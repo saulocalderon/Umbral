@@ -10,6 +10,8 @@
 
 Umbral é um jogo de mundo aberto, gratuito, de código aberto e sem fins lucrativos, concebido como uma ferramenta de educação espiritual. Nele, o jogador vive sucessivas encarnações e experimenta, na prática, a lei de causa e efeito: cada escolha — honesta ou desonesta, paciente ou agressiva — gera consequências que não terminam com a morte. Essas consequências acompanham o espírito no Umbral, a região espiritual densa para onde seguem os que viveram em baixa vibração, influenciam o tempo de permanência ali e as condições da reencarnação seguinte. O progresso interior fica guardado no *paracérebro* (para-brain), o sistema que conserva as virtudes conquistadas de uma vida para outra, mesmo quando as condições materiais mudam por completo. O cenário é a São Paulo real, com destaque para a Avenida Paulista e o bairro da Liberdade.
 
+O Umbral é um jogo online: os jogadores se conectam e compartilham o mesmo mundo.
+
 O jogo não pretende converter ninguém nem impor uma religião. Ele oferece uma experiência em que o próprio jogador observa e sente os resultados das suas escolhas.
 
 O projeto aceita contribuições em **português ou inglês**.

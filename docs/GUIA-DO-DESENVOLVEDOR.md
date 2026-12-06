@@ -26,7 +26,7 @@ Aceitamos contribuições em **português ou inglês**.
 
 ## 1. Visão rápida e regras imutáveis
 
-Leia primeiro o **[Briefing do Umbral](../BRIEFING.md)**. Ele reúne as ideias máximas do jogo e as **11 regras fundamentais (imutáveis)** em que o Umbral inteiro é moldado.
+Leia primeiro o **[Briefing do Umbral](../BRIEFING.md)**. Ele reúne as ideias máximas do jogo e as **12 regras fundamentais (imutáveis)** em que o Umbral inteiro é moldado.
 
 Qualquer contribuição — código, Blueprint, arte, áudio, situação ou diálogo — **precisa respeitar essas regras**. Elas podem ser aprofundadas e calibradas, mas o princípio de cada uma permanece. Em resumo:
 
@@ -403,7 +403,9 @@ O jogo trata de crime, morte, o Umbral (plano astral inferior denso), falanges e
 
 ### 7.8 Privacidade de dados de jogadores
 
-Quando houver contas, multiplayer ou telemetria: colete o mínimo, explique o que é guardado, não commite dumps de jogadores, e não exponha dados pessoais em issues, logs ou clips de debug. A primeira versão ainda é local e comunitária; a regra já vale para não criar um hábito ruim.
+Quando houver contas, multiplayer ou telemetria: colete o mínimo, explique o que é guardado, não commite dumps de jogadores, e não exponha dados pessoais em issues, logs ou clips de debug. O jogo é online por desenho: as pessoas se conectam e compartilham o mesmo mundo. As primeiras builds de desenvolvimento começam em modo local e um jogador, antes de entrar a rede (servidores dedicados / Epic Online Services); a regra de privacidade já vale para não criar um hábito ruim.
+
+O código de jogabilidade deve nascer pronto para replicação: autoridade no servidor e o sistema de replicação do Unreal, mesmo enquanto o protótipo ainda roda localmente.
 
 ### 7.9 Custo e qualidade da IA dos NPCs
 

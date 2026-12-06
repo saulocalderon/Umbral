@@ -66,6 +66,11 @@ The player may follow the path of crime or the ethical path. The game does not c
 
 Umbral is a community project, open source, non-profit, and 100% free. Authorship of the work is mine; the building is for anyone who wants to contribute. Being open source does not take authorship away.
 
+
+### Rule 12 — Umbral is an online game
+
+Umbral is an online game: players connect and share the same world. Magnetism, actions, and reactions do not happen only between the player and the NPCs: they also pass through the real people who are on the same plane. The shared world is the design of the game, not an optional extra.
+
 ---
 
 ## Pillars and vision

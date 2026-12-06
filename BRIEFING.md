@@ -66,6 +66,11 @@ O jogador pode seguir o caminho do crime ou o caminho ético. O jogo não conver
 
 O Umbral é um projeto comunitário, de código aberto, sem fins lucrativos e 100% gratuito. A autoria da obra é minha; a construção é de quem quiser contribuir. Ser código aberto não tira a autoria.
 
+
+### Regra 12 — Umbral é um jogo online
+
+Umbral é um jogo online: os jogadores se conectam e compartilham o mesmo mundo. O magnetismo, as ações e as reações não acontecem só entre o jogador e os NPCs: elas atravessam as pessoas reais que estão no mesmo plano. O mundo compartilhado é o desenho do jogo, não um extra opcional.
+
 ---
 
 ## Pilares e visão

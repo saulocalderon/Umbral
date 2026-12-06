@@ -10,6 +10,8 @@
 
 Umbral is a free, open-source, non-profit open-world game, conceived as a tool for spiritual education. In it, the player lives successive incarnations and experiences, in practice, the law of cause and effect: every choice — honest or dishonest, patient or aggressive — has consequences that do not end with death. Those consequences follow the spirit into the Umbral (a dense lower astral plane), the spiritual region toward which those who lived at a low vibration are drawn; they shape how long one remains there and the conditions of the next reincarnation. Inner progress is stored in the *paracérebro* (para-brain), the system that keeps the virtues you have earned from one life to the next, even when material conditions change completely. The setting is real São Paulo, with a focus on Avenida Paulista and the Liberdade neighbourhood.
 
+Umbral is an online game: players connect and share the same world.
+
 The game does not aim to convert anyone or to impose a religion. It offers an experience in which the player personally observes and feels the results of their choices.
 
 The project accepts contributions in **Portuguese or English**.

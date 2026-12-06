@@ -26,7 +26,7 @@ We accept contributions in **Portuguese or English**.
 
 ## 1. Quick overview and immutable rules
 
-Start with the **[Umbral Briefing](../BRIEFING.en.md)**. It holds the game’s core ideas and the **11 fundamental (immutable) rules** on which the whole of Umbral is built.
+Start with the **[Umbral Briefing](../BRIEFING.en.md)**. It holds the game’s core ideas and the **12 fundamental (immutable) rules** on which the whole of Umbral is built.
 
 Every contribution — code, Blueprint, art, audio, situation, or dialogue — **must respect those rules**. They can be deepened and calibrated, but the principle of each one stays. In short:
 
@@ -403,7 +403,9 @@ The game deals with crime, death, the Umbral (a dense lower astral plane), *fala
 
 ### 7.8 Privacy of player data
 
-When there are accounts, multiplayer, or telemetry: collect the minimum, explain what is stored, do not commit player dumps, and do not expose personal data in issues, logs, or debug clips. The first version is still local and community-based; the rule already applies so we do not build a bad habit.
+When there are accounts, multiplayer, or telemetry: collect the minimum, explain what is stored, do not commit player dumps, and do not expose personal data in issues, logs, or debug clips. The game is online by design: people connect and share the same world. Early development builds start in local, single-player mode, before networking (dedicated servers / Epic Online Services) is added; the privacy rule already applies so we do not build a bad habit.
+
+Gameplay code should be written replication-ready from the start: server-authoritative, using Unreal Engine replication, even while the prototype still runs locally.
 
 ### 7.9 NPC AI cost and quality
 
