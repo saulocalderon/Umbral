@@ -35,7 +35,7 @@ Para o projeto ser viável e a comunidade ver resultados cedo, a primeira versã
 
 Essa fatia deve demonstrar o princípio central do jogo: as escolhas feitas em vida têm consequências que continuam depois da morte. As demais áreas da cidade, o ciclo completo de reencarnações e o exílio planetário ficam para as versões seguintes.
 
-O [documento de conceito](docs/Umbral_Documento_de_Conceito.pdf) descreve a visão, as mecânicas e o escopo com mais detalhe.
+O [documento de conceito](docs/README.md) descreve a visão, as mecânicas e o escopo com mais detalhe. O PDF será disponibilizado nesta pasta em breve.
 
 ## Como contribuir
 
