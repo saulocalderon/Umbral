@@ -7,6 +7,8 @@
 > **[Guia do desenvolvedor](docs/GUIA-DO-DESENVOLVEDOR.md)** — o que instalar, como participar, regras e cuidados. Leia este guia antes de clonar o projeto para programar.
 >
 > **[Sobre o criador, os objetivos e como fazer o jogo bem feito](docs/SOBRE.md)**
+>
+> **[Roadmap](ROADMAP.md)** — as etapas do projeto. Etapa atual: **mapear a cidade de São Paulo inteira** ([mapeamento](docs/mapeamento/README.md)).
 
 Umbral é um jogo de mundo aberto, gratuito, de código aberto e sem fins lucrativos, concebido como uma ferramenta de educação espiritual. Nele, o jogador vive sucessivas encarnações e experimenta, na prática, a lei de causa e efeito: cada escolha — honesta ou desonesta, paciente ou agressiva — gera consequências que não terminam com a morte. Essas consequências acompanham o espírito no Umbral, a região espiritual densa para onde seguem os que viveram em baixa vibração, influenciam o tempo de permanência ali e as condições da reencarnação seguinte. O progresso interior fica guardado no *paracérebro* (para-brain), o sistema que conserva as virtudes conquistadas de uma vida para outra, mesmo quando as condições materiais mudam por completo. O cenário é a São Paulo real, com destaque para a Avenida Paulista e o bairro da Liberdade.
 
@@ -62,11 +64,13 @@ O [documento de conceito](docs/README.md) descreve a visão, as mecânicas e o e
 - **[Briefing do Umbral](BRIEFING.md)** — ideias máximas e regras fundamentais que não podem ser tiradas
 - **[Guia do desenvolvedor](docs/GUIA-DO-DESENVOLVEDOR.md)** — instalação, participação, regras e cuidados
 - **[Sobre o Umbral](docs/SOBRE.md)** — o criador, os objetivos, as ideias e como fazer o jogo bem feito
+- **[Roadmap](ROADMAP.md)** — etapas do projeto: 1) mapear a cidade, 2) padrões de aparência e proporção, 3) nascimento aleatório ponderado
+- [Mapeamento de São Paulo](docs/mapeamento/README.md) — plano, fontes e licenças, caminhamento da Paulista e rascunho do nascimento
 - [Sistema kármico](docs/design/sistema-karmico.md) — karma normal, nascimento, frequência e os oito planos
 - [IA dos NPCs](docs/design/ia-dos-npcs.md) — personalidade, magnetismo e API do Grok (xAI)
 - [Modelo de situações da comunidade](docs/ideias/MODELO.md) — para propor diálogos e reações emocionais
 
-Em inglês: [README](README.en.md), [Briefing](BRIEFING.en.md), [Developer guide](docs/DEVELOPER-GUIDE.md), [About](docs/ABOUT.en.md), [Karma system](docs/design/karma-system.en.md), [NPC AI](docs/design/npc-ai.en.md).
+Em inglês: [README](README.en.md), [Briefing](BRIEFING.en.md), [Roadmap](ROADMAP.en.md), [Mapping plan](docs/mapeamento/PLAN.en.md), [Developer guide](docs/DEVELOPER-GUIDE.md), [About](docs/ABOUT.en.md), [Karma system](docs/design/karma-system.en.md), [NPC AI](docs/design/npc-ai.en.md).
 
 ## Como contribuir
 

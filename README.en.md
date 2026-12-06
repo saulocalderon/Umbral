@@ -7,6 +7,8 @@
 > **[Developer guide](docs/DEVELOPER-GUIDE.md)** — what to install, how to take part, rules, and careful notes. Read this guide before you clone the project to program.
 >
 > **[About the creator, the goals, and how to make the game well](docs/ABOUT.en.md)**
+>
+> **[Roadmap](ROADMAP.en.md)** — the project stages. Current stage: **mapping the whole city of São Paulo** ([mapping plan](docs/mapeamento/PLAN.en.md)).
 
 Umbral is a free, open-source, non-profit open-world game, conceived as a tool for spiritual education. In it, the player lives successive incarnations and experiences, in practice, the law of cause and effect: every choice — honest or dishonest, patient or aggressive — has consequences that do not end with death. Those consequences follow the spirit into the Umbral (a dense lower astral plane), the spiritual region toward which those who lived at a low vibration are drawn; they shape how long one remains there and the conditions of the next reincarnation. Inner progress is stored in the *paracérebro* (para-brain), the system that keeps the virtues you have earned from one life to the next, even when material conditions change completely. The setting is real São Paulo, with a focus on Avenida Paulista and the Liberdade neighbourhood.
 
@@ -62,11 +64,13 @@ The [concept document index](docs/README.md) describes the vision, mechanics, an
 - **[Umbral Briefing](BRIEFING.en.md)** — core ideas and fundamental rules that cannot be removed
 - **[Developer guide](docs/DEVELOPER-GUIDE.md)** — setup, how to take part, rules, and careful notes
 - **[About Umbral](docs/ABOUT.en.md)** — the creator, the goals, the ideas, and how to make the game well
+- **[Roadmap](ROADMAP.en.md)** — project stages: 1) map the city, 2) appearance and proportion patterns, 3) weighted random birth
+- [São Paulo mapping plan](docs/mapeamento/PLAN.en.md) — sources, licences, pipeline, and how to help
 - [Karma system](docs/design/karma-system.en.md) — ordinary karma, birth, frequency, and the eight planes
 - [NPC AI](docs/design/npc-ai.en.md) — personality, magnetism, and the Grok (xAI) API
 - [Community situation template](docs/ideias/MODELO.md) — for proposing dialogues and emotional reactions (the template is in Portuguese; you may fill it in English)
 
-Portuguese originals: [README](README.md), [Briefing](BRIEFING.md), [Guia do desenvolvedor](docs/GUIA-DO-DESENVOLVEDOR.md), [Sobre](docs/SOBRE.md), [Sistema kármico](docs/design/sistema-karmico.md), [IA dos NPCs](docs/design/ia-dos-npcs.md).
+Portuguese originals: [README](README.md), [Briefing](BRIEFING.md), [Roadmap](ROADMAP.md), [Mapeamento](docs/mapeamento/README.md), [Guia do desenvolvedor](docs/GUIA-DO-DESENVOLVEDOR.md), [Sobre](docs/SOBRE.md), [Sistema kármico](docs/design/sistema-karmico.md), [IA dos NPCs](docs/design/ia-dos-npcs.md).
 
 ## How to contribute
 

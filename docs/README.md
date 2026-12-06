@@ -12,6 +12,11 @@ O projeto aceita contribuições em **português ou inglês**.
 - [Guia do desenvolvedor](GUIA-DO-DESENVOLVEDOR.md) — instalação, participação, regras e cuidados
 - [Sobre o Umbral](SOBRE.md) — o criador, os objetivos, as ideias e como fazer o jogo bem feito
 
+## Roadmap e mapeamento
+
+- [Roadmap](../ROADMAP.md) — etapas do projeto (etapa atual: mapear a cidade)
+- [Mapeamento de São Paulo](mapeamento/README.md) — [plano](mapeamento/PLANO.md), [fontes e atribuição](mapeamento/FONTES-E-ATRIBUICAO.md), [caminhamento da Paulista](mapeamento/CAMINHAMENTO-PAULISTA.md), [rascunho do nascimento](mapeamento/NASCIMENTO-RASCUNHO.md)
+
 ## Design
 
 - [Sistema kármico](design/sistema-karmico.md) — karma, nascimento, frequência e os oito planos
@@ -25,4 +30,4 @@ Ele reúne a visão, o cenário, as mecânicas, o modelo de produção comunitá
 
 Enquanto o PDF não entra no repositório, o resumo público do conceito está no [README principal](../README.md). Propostas de situações, diálogos e reações emocionais podem ser enviadas com o [modelo em `docs/ideias/`](ideias/MODELO.md).
 
-English: [Briefing](../BRIEFING.en.md), [Developer guide](DEVELOPER-GUIDE.md), [About](ABOUT.en.md), [Karma system](design/karma-system.en.md), [NPC AI](design/npc-ai.en.md).
+English: [Briefing](../BRIEFING.en.md), [Roadmap](../ROADMAP.en.md), [Mapping plan](mapeamento/PLAN.en.md), [Developer guide](DEVELOPER-GUIDE.md), [About](ABOUT.en.md), [Karma system](design/karma-system.en.md), [NPC AI](design/npc-ai.en.md).

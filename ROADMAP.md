@@ -1,0 +1,41 @@
+🇧🇷 Português | 🇺🇸 [English](ROADMAP.en.md)
+
+# Roadmap do Umbral
+
+O Umbral vai ser construído por etapas. Cada etapa só começa quando a anterior estiver bem estudada. As regras fundamentais do [Briefing](BRIEFING.md) valem para todas.
+
+## Etapa 1 — Mapear a cidade (etapa atual, foco total)
+
+Antes de qualquer outra coisa, a gente estuda São Paulo inteira, do jeito que ela é: todos os prédios, casas, ruas, vielas, praças, relevo e marcos, em todas as subprefeituras, do centro às periferias e às favelas.
+
+- Inventário de **todas as edificações do município** (cerca de 2,8 milhões no GeoSampa), com planta e altura, separadas por subprefeitura e distrito.
+- Ruas, vielas e caminhos de pedestre (OpenStreetMap), relevo e marcos da cidade.
+- Lacunas mapeadas: onde os dados abertos não mostram a cidade real (principalmente nas favelas), e como completar.
+- Roteiro de rua (caminhamento), começando pela Avenida Paulista e pelo corredor Paulista → Vila Mariana → Ipiranga → Sacomã → Heliópolis.
+
+Plano completo, fontes e licenças: **[docs/mapeamento](docs/mapeamento/README.md)**.
+
+## Etapa 2 — Padrões de aparência e de proporção
+
+Com a cidade estudada, definir como cada região se parece e em que proporção: tipos de prédio e de casa, materiais, fachadas, densidade, escala das ruas, vegetação, comércio, quantidade de pessoas e de carros. Esses padrões viram regras de geração procedural (PCG) no Unreal, e os marcos (MASP, Conjunto Nacional, Museu do Ipiranga etc.) são modelados à mão.
+
+## Etapa 3 — Nascimento aleatório ponderado
+
+O lugar onde o personagem nasce é sorteado, mas o sorteio segue a cidade real: **há muito mais pessoas pobres do que ricas ou de classe média**, então nascer numa região popular ou numa comunidade é bem mais provável do que nascer nos Jardins. Sempre com uma certa aleatoriedade. O primeiro rascunho dos pesos está em [docs/mapeamento/NASCIMENTO-RASCUNHO.md](docs/mapeamento/NASCIMENTO-RASCUNHO.md).
+
+## Próximas etapas
+
+A definir. Elas serão pensadas depois do mapeamento, com a comunidade.
+
+## Ideias futuras: sincronização com a cidade real
+
+> **Atenção:** são ideias para o futuro, **não** trabalho atual. Nada disso começa antes de a Etapa 1 estar pronta, e cada ideia ainda precisa de estudo de dados, licenças e privacidade.
+
+A ideia é que algumas coisas do jogo acompanhem a São Paulo de verdade, a partir de dados abertos:
+
+- **Renda e população:** o Censo 2022 do IBGE, por setor censitário (praticamente quarteirão a quarteirão), como base do nascimento aleatório ponderado: quantas pessoas moram em cada lugar e com que renda.
+- **Saúde:** dados do DATASUS e da Prefeitura (doenças, mortalidade, hospitais e postos por região) para definir a expectativa de vida e o risco de doença conforme o lugar de nascimento, como já diz o briefing.
+- **Movimentação:** os ônibus em tempo real da SPTrans (API Olho Vivo) e os horários (GTFS) do metrô e da CPTM, para o trânsito e o transporte do jogo seguirem a cidade.
+- **Clima e hora:** chuva, temperatura, dia e noite iguais aos de São Paulo naquele momento.
+- **Segurança:** estatísticas de criminalidade por região da Secretaria da Segurança Pública (SSP-SP) para definir o risco de ataque em cada lugar.
+- **Política dentro do jogo:** os jogadores votam, no próprio jogo, em vereadores e em um prefeito **do Umbral**. As decisões desses eleitos mudam a cidade (saúde, polícia, impostos) e têm consequências kármicas. **Partidos e candidatos reais ficam de fora**, para a comunidade continuar apartidária e o jogo não virar briga política.

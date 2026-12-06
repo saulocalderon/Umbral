@@ -1,0 +1,12 @@
+🇧🇷 Português | 🇺🇸 [English plan](PLAN.en.md) · [Roadmap](../../ROADMAP.md)
+
+# Mapeamento de São Paulo (Etapa 1)
+
+A primeira etapa do Umbral é mapear a cidade inteira, do jeito que ela é. Esta pasta reúne o estudo:
+
+- **[PLANO.md](PLANO.md)** — o plano de mapeamento da cidade toda: fontes, licenças, o que pode entrar no jogo e o que é só referência, pipeline, cobertura por subprefeitura e como ajudar. ([English](PLAN.en.md))
+- **[FONTES-E-ATRIBUICAO.md](FONTES-E-ATRIBUICAO.md)** — cada fonte de dados, a licença verificada e o crédito obrigatório.
+- **[CAMINHAMENTO-PAULISTA.md](CAMINHAMENTO-PAULISTA.md)** — roteiro de rua: a Avenida Paulista inteira, as descidas e o corredor até Heliópolis.
+- **[NASCIMENTO-RASCUNHO.md](NASCIMENTO-RASCUNHO.md)** — *rascunho* dos pesos do nascimento aleatório (mais gente pobre do que rica).
+
+Os scripts estão em [`Tools/city`](../../Tools/city/README.md). **Os dados baixados não ficam no Git**: cada pessoa roda os scripts e guarda os dados fora do repositório.
