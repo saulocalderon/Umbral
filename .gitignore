@@ -56,3 +56,9 @@ desktop.ini
 Content/Megascans/
 Content/Fab/
 Content/MetaHumans/
+
+# Secrets and local environment (never commit real keys)
+.env
+.env.local
+.env.*.local
+!.env.example
