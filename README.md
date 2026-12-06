@@ -1,15 +1,29 @@
+🇧🇷 Português | 🇺🇸 [English](README.en.md)
+
 # Umbral
 
 > **[Briefing do Umbral](BRIEFING.md)** — as ideias máximas do jogo e as **regras fundamentais (imutáveis)** em que ele é todo moldado.
+>
+> **[Guia do desenvolvedor](docs/GUIA-DO-DESENVOLVEDOR.md)** — o que instalar, como participar, regras e cuidados. Leia este guia antes de clonar o projeto para programar.
+>
+> **[Sobre o criador, os objetivos e como fazer o jogo bem feito](docs/SOBRE.md)**
 
-Umbral é um jogo de mundo aberto, gratuito, de código aberto e sem fins lucrativos, concebido como uma ferramenta de educação espiritual. Nele, o jogador vive sucessivas encarnações e experimenta, na prática, a lei de causa e efeito: cada escolha — honesta ou desonesta, paciente ou agressiva — gera consequências que não terminam com a morte. Essas consequências acompanham o espírito no Umbral, a região espiritual densa para onde seguem os que viveram em baixa vibração, influenciam o tempo de permanência ali e as condições da reencarnação seguinte. O progresso interior fica guardado no paracérebro, o sistema que conserva as virtudes conquistadas de uma vida para outra, mesmo quando as condições materiais mudam por completo. O cenário é a São Paulo real, com destaque para a Avenida Paulista e o bairro da Liberdade.
+Umbral é um jogo de mundo aberto, gratuito, de código aberto e sem fins lucrativos, concebido como uma ferramenta de educação espiritual. Nele, o jogador vive sucessivas encarnações e experimenta, na prática, a lei de causa e efeito: cada escolha — honesta ou desonesta, paciente ou agressiva — gera consequências que não terminam com a morte. Essas consequências acompanham o espírito no Umbral, a região espiritual densa para onde seguem os que viveram em baixa vibração, influenciam o tempo de permanência ali e as condições da reencarnação seguinte. O progresso interior fica guardado no *paracérebro* (para-brain), o sistema que conserva as virtudes conquistadas de uma vida para outra, mesmo quando as condições materiais mudam por completo. O cenário é a São Paulo real, com destaque para a Avenida Paulista e o bairro da Liberdade.
 
 O jogo não pretende converter ninguém nem impor uma religião. Ele oferece uma experiência em que o próprio jogador observa e sente os resultados das suas escolhas.
+
+O projeto aceita contribuições em **português ou inglês**.
+
+## Quem criou
+
+**Saulo Ramos Calderon** é o autor do Umbral e criador do canal no YouTube [Espiritualidade com Simplicidade e Pé no Chão](https://www.youtube.com/@saulocalderon) (@saulocalderon), com cerca de 325 mil inscritos (dezembro de 2026). Ele fala de espiritualidade de um jeito simples e com o pé no chão. Nasceu em Santos (SP) e vive em São Paulo. Já pensava neste jogo há bastante tempo; a ideia ganhou corpo durante uma live no canal.
+
+A página **[Sobre o Umbral](docs/SOBRE.md)** conta quem ele é (só o que é público), os objetivos do projeto, as ideias do game e um plano concreto de como deixar o jogo muito bem feito.
 
 ## Mecânicas principais
 
 - **Nascimento e limitações:** cada vida começa com um nascimento em condição sorteada (rica ou pobre, em diferentes bairros e contextos). Independente da condição social, o personagem nasce sem certas habilidades sociais e emocionais — como a paciência e a gentileza automática — que precisam ser conquistadas.
-- **Paracérebro:** o que o personagem desenvolve de verdade — virtudes, autocontrole, compreensão — fica registrado no paracérebro e acompanha o espírito na vida seguinte.
+- **Paracérebro:** o que o personagem desenvolve de verdade — virtudes, autocontrole, compreensão — fica registrado no *paracérebro* (para-brain) e acompanha o espírito na vida seguinte.
 - **Caminho ético e tentação:** estudar, trabalhar com honestidade e se controlar diante de provocações aproximam o personagem das virtudes. O crime oferece dinheiro rápido; o jogo não proíbe esse atalho, apenas registra e devolve as consequências.
 - **Karma e magnetismo:** roubar, matar ou agir com maldade acumula karma negativo, que dificulta a próxima encarnação. Quem carrega esse peso emite um magnetismo de agressividade: NPCs e outros jogadores passam a hostilizá-lo com mais facilidade.
 - **Morte não encerra o jogo:** ao desencarnar, o espírito segue para o plano compatível com a frequência em que vibrou. Quem agiu mal permanece no Umbral por um tempo proporcional ao mal praticado (contado em dias reais), podendo integrar falanges e cumprir tarefas até se libertar. No limite extremo, o personagem perde o direito de reencarnar na Terra e é enviado a um exílio planetário.
@@ -22,10 +36,12 @@ A primeira plataforma é o Windows. A base prevista do projeto é:
 - **Unreal Engine 5** — motor do jogo, renderização e mundo aberto
 - **Blender** — modelagem 3D de cenários e objetos
 - **OpenStreetMap / Cesium** — reprodução geográfica de São Paulo
-- **MetaHuman** — personagens humanos realistas
+- **MetaHuman** — personagens humanos realistas (uso local; não entra no repositório público)
 - **Epic Online Services** — conexão entre jogadores no mesmo mundo
 - **IA para NPCs** — diálogos e reações emocionais dos personagens
 - **Git com Git LFS** — versionamento de código e de arquivos grandes, aberto à comunidade
+
+O passo a passo de instalação está no [guia do desenvolvedor](docs/GUIA-DO-DESENVOLVEDOR.md).
 
 ## Primeira versão
 
@@ -39,12 +55,16 @@ Essa fatia deve demonstrar o princípio central do jogo: as escolhas feitas em v
 
 O [documento de conceito](docs/README.md) descreve a visão, as mecânicas e o escopo com mais detalhe. O PDF será disponibilizado nesta pasta em breve.
 
-## Documentação de design
+## Documentação
 
 - **[Briefing do Umbral](BRIEFING.md)** — ideias máximas e regras fundamentais que não podem ser tiradas
+- **[Guia do desenvolvedor](docs/GUIA-DO-DESENVOLVEDOR.md)** — instalação, participação, regras e cuidados
+- **[Sobre o Umbral](docs/SOBRE.md)** — o criador, os objetivos, as ideias e como fazer o jogo bem feito
 - [Sistema kármico](docs/design/sistema-karmico.md) — karma normal, nascimento, frequência e os oito planos
 - [IA dos NPCs](docs/design/ia-dos-npcs.md) — personalidade, magnetismo e API do Grok (xAI)
 - [Modelo de situações da comunidade](docs/ideias/MODELO.md) — para propor diálogos e reações emocionais
+
+Em inglês: [README](README.en.md), [Briefing](BRIEFING.en.md), [Developer guide](docs/DEVELOPER-GUIDE.md), [About](docs/ABOUT.en.md), [Karma system](docs/design/karma-system.en.md), [NPC AI](docs/design/npc-ai.en.md).
 
 ## Como contribuir
 
@@ -52,9 +72,12 @@ O Umbral é um projeto comunitário. Precisamos de:
 
 - **programadores** (Unreal Engine 5 / C++)
 - **modeladores 3D** e **texturistas**
+- **animadores**, **som** e **testers**
 - **quem não programa:** a comunidade também pode contribuir escrevendo **diálogos, situações e reações emocionais**, que vão alimentar o comportamento dos NPCs. Use o [modelo em `docs/ideias/`](docs/ideias/MODELO.md) para enviar uma proposta.
 
-Um servidor no **Discord** será anunciado em breve. Enquanto isso, abra uma issue ou um pull request neste repositório. Veja também o [guia de contribuição](CONTRIBUTING.md).
+Um servidor no **Discord** será anunciado em breve, e haverá **sábados comunitários**. Enquanto isso, abra uma issue ou um pull request neste repositório.
+
+Leia o **[guia do desenvolvedor](docs/GUIA-DO-DESENVOLVEDOR.md)** (completo) e o [guia curto de contribuição](CONTRIBUTING.md).
 
 ## Assets da Epic Games
 
