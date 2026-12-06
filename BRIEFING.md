@@ -1,3 +1,5 @@
+🇧🇷 Português | 🇺🇸 [English](BRIEFING.en.md)
+
 # Briefing do Umbral
 
 As ideias máximas do jogo. Este documento reúne o que eu, **Saulo Ramos Calderon**, concebi para o Umbral: a visão, as regras em que o game inteiro é moldado, o sistema kármico, as dimensões, a inteligência dos NPCs e o modo de produção comunitária. Tudo o que falei no documento de conceito, no áudio sobre o karma e nas conversas seguintes está aqui, organizado para quem for construir o jogo — e para não se perder o que não pode ser tirado.

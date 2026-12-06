@@ -1,3 +1,5 @@
+🇧🇷 Português | 🇺🇸 [English](karma-system.en.md)
+
 # Sistema kármico
 
 Documento de design do sistema kármico do **Umbral**. Reúne, em forma de especificação, o que eu, **Saulo Ramos Calderon**, expliquei sobre o karma, o nascimento, a personalidade, a frequência e os planos — e propõe variáveis e números iniciais para começarmos a implementar. Onde houver fórmula ou faixa numérica, está marcado como **proposta inicial, a calibrar**. O que eu ainda não defini não foi inventado.

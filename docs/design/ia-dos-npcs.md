@@ -1,3 +1,5 @@
+🇧🇷 Português | 🇺🇸 [English](npc-ai.en.md)
+
 # IA dos NPCs
 
 Arquitetura para os personagens não-jogadores do **Umbral** deixarem de ser só uma coisa mecânica. A inteligência artificial entra no controle dos NPCs e na análise das personalidades — diálogo, decisão e a forma como cada um reage ao magnetismo do jogador. Vamos usar a API do Grok, da xAI, com a chave que eu, **Saulo Ramos Calderon**, fornecer. Nenhuma chave entra no repositório.
