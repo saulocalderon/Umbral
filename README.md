@@ -1,5 +1,7 @@
 # Umbral
 
+> **[Briefing do Umbral](BRIEFING.md)** — as ideias máximas do jogo e as **regras fundamentais (imutáveis)** em que ele é todo moldado.
+
 Umbral é um jogo de mundo aberto, gratuito, de código aberto e sem fins lucrativos, concebido como uma ferramenta de educação espiritual. Nele, o jogador vive sucessivas encarnações e experimenta, na prática, a lei de causa e efeito: cada escolha — honesta ou desonesta, paciente ou agressiva — gera consequências que não terminam com a morte. Essas consequências acompanham o espírito no Umbral, a região espiritual densa para onde seguem os que viveram em baixa vibração, influenciam o tempo de permanência ali e as condições da reencarnação seguinte. O progresso interior fica guardado no paracérebro, o sistema que conserva as virtudes conquistadas de uma vida para outra, mesmo quando as condições materiais mudam por completo. O cenário é a São Paulo real, com destaque para a Avenida Paulista e o bairro da Liberdade.
 
 O jogo não pretende converter ninguém nem impor uma religião. Ele oferece uma experiência em que o próprio jogador observa e sente os resultados das suas escolhas.
@@ -36,6 +38,13 @@ Para o projeto ser viável e a comunidade ver resultados cedo, a primeira versã
 Essa fatia deve demonstrar o princípio central do jogo: as escolhas feitas em vida têm consequências que continuam depois da morte. As demais áreas da cidade, o ciclo completo de reencarnações e o exílio planetário ficam para as versões seguintes.
 
 O [documento de conceito](docs/README.md) descreve a visão, as mecânicas e o escopo com mais detalhe. O PDF será disponibilizado nesta pasta em breve.
+
+## Documentação de design
+
+- **[Briefing do Umbral](BRIEFING.md)** — ideias máximas e regras fundamentais que não podem ser tiradas
+- [Sistema kármico](docs/design/sistema-karmico.md) — karma normal, nascimento, frequência e os oito planos
+- [IA dos NPCs](docs/design/ia-dos-npcs.md) — personalidade, magnetismo e API do Grok (xAI)
+- [Modelo de situações da comunidade](docs/ideias/MODELO.md) — para propor diálogos e reações emocionais
 
 ## Como contribuir
 
