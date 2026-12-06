@@ -1,0 +1,58 @@
+# Unreal Engine 5
+Binaries/
+DerivedDataCache/
+Intermediate/
+Saved/
+Build/
+FileOpenOrder/
+obj/
+.vs/
+.vscode/
+.idea/
+*.sln
+*.suo
+*.opensdf
+*.sdf
+*.VC.db
+*.VC.opendb
+*.vcxproj
+*.vcxproj.filters
+*.vcxproj.user
+*.xcodeproj
+*.xcworkspace
+*.code-workspace
+
+# Compiled / packaged
+*.dll
+*.exe
+*.lib
+*.app
+*.ipa
+*.apk
+*.a
+*.so
+*.dylib
+*.pdb
+*.ipdb
+*.iobj
+*.exp
+*.obj
+*.pak
+*.lnk
+
+# Local / OS
+*.log
+*.tmp
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Rider / Visual Studio extras
+*.sln.DotSettings.user
+*.user
+
+# Do not commit Epic Marketplace / Fab / MetaHuman content
+# (license forbids public redistribution)
+Content/Megascans/
+Content/Fab/
+Content/MetaHumans/
