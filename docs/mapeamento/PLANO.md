@@ -42,7 +42,86 @@ Volume estimado: os arquivos por subprefeitura somam algumas centenas de MB comp
 
 ## 4. Cobertura por subprefeitura
 
-O inventário municipal está sendo gerado; a tabela por subprefeitura (quantidade de prédios, com altura, mediana e máxima, e lacunas em favelas) entra aqui assim que ele terminar.
+Inventário completo do GeoSampa (`geoportal:edificacao`), baixado em 6 de dezembro de 2026: **2.817.745 edificações, 98 % com altura**. Cada prédio foi atribuído à subprefeitura pelo centroide. "Fora" são 3.229 prédios na borda, que caíram fora dos limites simplificados. A coluna "Favelas c/ ocupação < 25 %" conta as favelas da camada HABISP em que as plantas cobrem menos de 25 % do polígono, o que indica lacuna.
+
+| Subprefeitura | Edificações | Com altura | Mediana | P90 | Máx. | ≥ 50 m | Em favela | Favelas c/ ocupação < 25 % |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|
+| Penha | 157.405 | 100 % | 4,0 m | 7,4 m | 128,2 m | 80 | 627 | 24 |
+| Capela Do Socorro | 146.232 | 96 % | 3,5 m | 6,3 m | 83,0 m | 18 | 5.592 | 58 |
+| Itaquera | 137.614 | 100 % | 4,2 m | 7,6 m | 70,4 m | 7 | 2.532 | 26 |
+| Sao Mateus | 123.257 | 100 % | 4,0 m | 7,0 m | 51,0 m | 3 | 3.192 | 21 |
+| Pirituba-Jaragua | 111.297 | 99 % | 4,4 m | 7,8 m | 71,3 m | 41 | 2.245 | 55 |
+| Sao Miguel | 109.205 | 100 % | 3,6 m | 6,7 m | 53,2 m | 2 | 4.273 | 17 |
+| Butanta | 107.080 | 95 % | 4,5 m | 7,9 m | 126,1 m | 282 | 619 | 35 |
+| Mooca | 103.932 | 99 % | 5,2 m | 8,2 m | 90,2 m | 387 | 18 | 1 |
+| Itaim Paulista | 101.899 | 100 % | 3,8 m | 6,7 m | 43,5 m | 0 | 2.088 | 11 |
+| M Boi Mirim | 101.392 | 97 % | 3,7 m | 6,7 m | 62,1 m | 15 | 7.837 | 92 |
+| Ipiranga | 98.280 | 99 % | 4,3 m | 7,6 m | 91,2 m | 210 | 1.235 | 33 |
+| Aricanduva-Formosa-Carrao | 96.190 | 99 % | 4,3 m | 7,7 m | 5143,0 m | 126 | 206 | 5 |
+| Campo Limpo | 95.656 | 98 % | 4,0 m | 7,2 m | 96,0 m | 298 | 2.665 | 121 |
+| Santana-Tucuruvi | 94.101 | 98 % | 4,7 m | 8,2 m | 93,2 m | 373 | 108 | 7 |
+| Freguesia-Brasilandia | 88.767 | 99 % | 4,6 m | 7,9 m | 78,2 m | 68 | 2.120 | 61 |
+| Cidade Ademar | 86.848 | 98 % | 3,9 m | 6,9 m | 60,2 m | 6 | 4.302 | 73 |
+| Vila Prudente | 83.330 | 100 % | 4,3 m | 7,9 m | 111,3 m | 73 | 139 | 11 |
+| Santo Amaro | 82.745 | 96 % | 3,9 m | 7,1 m | 120,4 m | 293 | 171 | 15 |
+| Jacana-Tremembe | 82.160 | 98 % | 4,3 m | 7,6 m | 71,9 m | 19 | 3.319 | 20 |
+| Vila Maria-Vila Guilherme | 81.897 | 99 % | 4,4 m | 7,6 m | 72,7 m | 30 | 184 | 18 |
+| Lapa | 80.524 | 98 % | 4,7 m | 8,5 m | 101,7 m | 471 | 258 | 10 |
+| Casa Verde-Cachoeirinha | 75.236 | 99 % | 4,2 m | 7,6 m | 79,4 m | 49 | 510 | 25 |
+| Vila Mariana | 74.958 | 97 % | 5,1 m | 8,4 m | 93,9 m | 909 | 22 | 2 |
+| Pinheiros | 74.435 | 96 % | 5,8 m | 10,4 m | 319,0 m | 1.564 | 29 | 1 |
+| Ermelino Matarazzo | 73.446 | 100 % | 4,0 m | 7,3 m | 101,3 m | 6 | 933 | 12 |
+| Sapopemba | 71.694 | 99 % | 4,7 m | 7,8 m | 107,9 m | 1 | 2.831 | 18 |
+| Guaianases | 69.927 | 100 % | 3,8 m | 7,0 m | 52,9 m | 1 | 1.849 | 21 |
+| Se | 55.447 | 99 % | 6,6 m | 26,5 m | 135,5 m | 1.330 | 26 | 2 |
+| Jabaquara | 47.774 | 99 % | 3,9 m | 7,2 m | 76,5 m | 63 | 564 | 40 |
+| Parelheiros | 37.649 | 96 % | 3,3 m | 5,8 m | 76,2 m | 1 | 1.267 | 13 |
+| Cidade Tiradentes | 33.691 | 100 % | 3,6 m | 6,8 m | 36,4 m | 0 | 603 | 7 |
+| Perus | 30.448 | 97 % | 3,9 m | 7,3 m | 47,9 m | 0 | 83 | 12 |
+| Fora | 3.229 | 94 % | 3,4 m | 6,3 m | 21,8 m | 0 | 241 | 6 |
+| **Total** | **2.817.745** | **98 %** | | | | **6.726** | **52.688** | **1112** |
+
+Dados: PMSP / GeoSampa, CC BY-SA 4.0. Gerado por [`Tools/city/geosampa_inventario.py`](../../Tools/city/README.md).
+
+**Alturas com erro:** há valores impossíveis, como 5.143 m em Aricanduva e 319 m em Pinheiros (o prédio mais alto da cidade tem menos de 200 m). No jogo, alturas acima de 180 m precisam de conferência manual.
+
+### Lacuna principal: as favelas
+
+O GeoSampa mapeia muito bem a cidade formal, mas **quase não tem as casas dentro das favelas**:
+
+- a camada HABISP registra **397.408 domicílios** em 1.697 favelas, e o GeoSampa só tem **52.688 edificações** dentro delas, cerca de 13 %;
+- na mediana, há 0,05 edificação mapeada por domicílio, e 700 das 1.114 favelas com 50 domicílios ou mais têm menos de 10 % de cobertura;
+- em **Heliópolis**, são 15.843 domicílios para 571 edificações no GeoSampa (433 no Microsoft Building Footprints);
+- em **Paraisópolis**, são 17.159 domicílios para 110 edificações no GeoSampa (1.065 no Microsoft).
+
+As plantas do Microsoft (satélite, CDLA Permissive 2.0) também falham: somam 31.573 dentro das favelas, porque juntam telhados colados em blocos grandes. Para mapear as vielas de verdade, os próximos passos são:
+
+1. testar o **Google Open Buildings v3**, que costuma separar melhor casas coladas;
+2. ver o que o **OpenStreetMap** já tem em cada favela;
+3. organizar **mapeamento coletivo** com moradores e com projetos que já fazem isso nas comunidades;
+4. enquanto isso, gerar o casario por regra (PCG), usando a área, os domicílios e as vielas conhecidas.
+
+Maiores lacunas (favelas com mais de 2 ha e ocupação abaixo de 25 %):
+
+| Favela | Subprefeitura | Área (ha) | Edificações | Ocupação |
+|---|---|---:|---:|---:|
+| PARAISÓPOLIS | Campo Limpo | 74,8 | 110 | 2 % |
+| HELIÓPOLIS | Ipiranga | 62,6 | 571 | 6 % |
+| BOULEVARD DA PAZ | M Boi Mirim | 37,7 | 705 | 14 % |
+| PARQUE NOVO GRAJAÚ / JOÃO CABANAS | Capela Do Socorro | 30,7 | 24 | 0 % |
+| CHÁCARA SANTA MARIA | Campo Limpo | 22,7 | 731 | 22 % |
+| JARDIM NOVA PANTANAL | Cidade Ademar | 22,0 | 530 | 15 % |
+| PARAGUAI | Capela Do Socorro | 17,2 | 123 | 5 % |
+| PARQUE TAIPAS | Pirituba-Jaragua | 17,0 | 254 | 8 % |
+| CHÁCARA SONHO AZUL - A | Fora | 15,7 | 691 | 24 % |
+| GUAICURI I | Cidade Ademar | 14,9 | 185 | 6 % |
+| JARDIM COLOMBO | Butanta | 14,5 | 23 | 2 % |
+| NOVA GRAJAU I E II | Capela Do Socorro | 14,4 | 191 | 9 % |
+| JARDIM PARANÁ | Freguesia-Brasilandia | 13,9 | 42 | 2 % |
+| JARDIM JAQUELINE | Butanta | 13,4 | 9 | 0 % |
+| BENTO GUELFI | Sao Mateus | 13,4 | 4 | 0 % |
+
+### Corredor Paulista → Heliópolis (OpenStreetMap)
 
 Já mapeado em detalhe (OSM, dezembro de 2026), no corredor da Paulista até Heliópolis:
 

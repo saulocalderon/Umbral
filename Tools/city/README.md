@@ -5,6 +5,7 @@ Scripts pequenos (licença MIT, como o resto do código) que baixam e organizam 
 | Script | O que faz | Dados gerados (licença dos dados) |
 |---|---|---|
 | `geosampa_inventario.py` | Baixa todas as edificações do município pelo WFS do GeoSampa (camada `geoportal:edificacao`, ~2,8 milhões, com altura), mais subprefeituras, distritos e favelas; separa por subprefeitura (`.geojsonl.gz`) e gera estatísticas por subprefeitura e por favela. Retoma de onde parou. | CC BY-SA 4.0 — PMSP / GeoSampa |
+| `geosampa_tabela.py` | Lê as estatísticas geradas pelo inventário e escreve `tabela-subprefeituras.md` (tabela por subprefeitura e maiores lacunas em favelas). | CC BY-SA 4.0 — PMSP / GeoSampa |
 | `osm_baixar.py` | Baixa um retângulo do OpenStreetMap em ladrilhos (API 0.6) e gera `buildings.geojson`, `roads.geojson` e `contagem.json`. | ODbL 1.0 — © colaboradores do OpenStreetMap |
 
 Requisitos: Python 3.9+ e `numpy` (o Python que vem com o Blender serve: `D:\Apps\Blender\5.3\python\bin\python.exe`).
