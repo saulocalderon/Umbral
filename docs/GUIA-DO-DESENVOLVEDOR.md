@@ -134,9 +134,11 @@ git lfs install
 2. Entre com a **sua conta da Epic** (gratuita). O Unreal só instala com login.
 3. Em *Unreal Engine* → *Library* → *Engine versions* → *Install*, escolha a versão do motor.
 
-**Versão do Unreal Engine 5 deste projeto:** a definir no primeiro commit do projeto Unreal. Até lá, não instale “qualquer 5.x” e saia commitando. **Todas as pessoas do time devem usar exatamente a mesma versão**, assim que ela for fixada no `.uproject` e neste guia. Versões diferentes quebram assets, módulos e o CI.
+**Versão do Unreal Engine 5 deste projeto: 5.8 (5.8.4).** O `Umbral.uproject` fixa `"EngineAssociation": "5.8"`. **Todas as pessoas do time devem usar exatamente a mesma versão (5.8.x)**. Versões diferentes quebram assets, módulos e o CI. Não instale “qualquer 5.x” e não deixe o editor “converter” o projeto para outra versão.
 
-Quando a versão estiver definida, atualize este parágrafo e o arquivo `.uproject`.
+Se um dia o time decidir subir de versão, isso é uma decisão coletiva: atualize este parágrafo e o `.uproject` no mesmo PR.
+
+**Plugin Cesium for Unreal (mapa e relevo reais de São Paulo):** versão **2.32.0** para UE 5.8 (arquivo `CesiumForUnreal-58-v2.32.0.zip` em [CesiumGS/cesium-unreal, releases](https://github.com/CesiumGS/cesium-unreal/releases)). Extraia em `Plugins/CesiumForUnreal/` dentro do projeto. A pasta está no `.gitignore` (são mais de 1 GB de binários), então cada pessoa instala a sua; o `Umbral.uproject` já habilita o plugin. O plugin compila junto com o projeto na primeira vez (demora).
 
 Instale o motor no SSD grande. No launcher, você escolhe o disco e a pasta no momento da instalação.
 
@@ -158,7 +160,7 @@ A edição Community é gratuita e suficiente.
 | 5.7 | VS 2022 é o padrão; VS 2026 aparece como experimental |
 | 5.8 ou 5.9 | A documentação atual pede **Visual Studio 2026** para o desenvolvimento geral (VS 2022 17.14+ ainda aparece na tabela da 5.8, com ressalvas). Confirme na página oficial na hora de fixar a versão |
 
-Até o primeiro commit do projeto Unreal, o ponto de partida prático é o **Visual Studio 2022 Community**, que cobre as versões 5.4–5.7. Se o projeto nascer em 5.8 ou posterior, o time passa a usar a versão de Visual Studio que a Epic indicar, e este guia será atualizado. Não misture toolchains no mesmo branch.
+O projeto está fixado no **UE 5.8**. A Epic indica Visual Studio 2026 para o desenvolvimento geral na 5.8, mas o **Visual Studio 2022 Community 17.14** (toolchain MSVC 14.44, workloads *Game development with C++* e *Desktop development with C++*) compilou o projeto Umbral com sucesso no UE 5.8.4, e é o que a máquina principal do projeto usa. Quem preferir o VS 2026 deve seguir a página oficial da Epic. Não misture toolchains no mesmo branch.
 
 **Workloads** a marcar no instalador (aba *Workloads*), alinhados ao que a Epic pede:
 

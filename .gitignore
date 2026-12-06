@@ -51,6 +51,13 @@ desktop.ini
 *.sln.DotSettings.user
 *.user
 
+# All of Content/ stays local for now.
+# The Third Person template maps, Characters, Input and LevelPrototyping packs
+# are Epic assets and must not go in a public repository. See Content/README.md
+# for how to regenerate them from a local UE 5.8 install.
+Content/*
+!Content/README.md
+
 # Do not commit Epic Marketplace / Fab / MetaHuman content
 # (license forbids public redistribution)
 Content/Megascans/
@@ -62,3 +69,14 @@ Content/MetaHumans/
 .env.local
 .env.*.local
 !.env.example
+
+# Third-party plugins installed locally (Cesium for Unreal, ~1+ GB of binaries): install per docs, do not commit
+Plugins/CesiumForUnreal/
+
+
+# Per-user editor folders
+Content/Developers/
+Content/Collections/
+
+# Cesium local request cache
+cesium-request-cache.sqlite*
