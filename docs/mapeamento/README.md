@@ -2,7 +2,7 @@
 
 # Mapeamento de São Paulo (Etapa 1)
 
-A primeira etapa do Umbral é mapear a cidade inteira, do jeito que ela é. Esta pasta reúne o estudo:
+A primeira etapa do 1 Umbral é mapear a cidade inteira, do jeito que ela é. Esta pasta reúne o estudo:
 
 - **[PLANO.md](PLANO.md)** — o plano de mapeamento da cidade toda: fontes, licenças, o que pode entrar no jogo e o que é só referência, pipeline, cobertura por subprefeitura e como ajudar. ([English](PLAN.en.md))
 - **[FONTES-E-ATRIBUICAO.md](FONTES-E-ATRIBUICAO.md)** — cada fonte de dados, a licença verificada e o crédito obrigatório.

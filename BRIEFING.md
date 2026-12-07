@@ -1,8 +1,8 @@
 🇧🇷 Português | 🇺🇸 [English](BRIEFING.en.md)
 
-# Briefing do Umbral
+# Briefing do 1 Umbral
 
-As ideias máximas do jogo. Este documento reúne o que eu, **Saulo Ramos Calderon**, concebi para o Umbral: a visão, as regras em que o game inteiro é moldado, o sistema kármico, as dimensões, a inteligência dos NPCs e o modo de produção comunitária. Tudo o que falei no documento de conceito, no áudio sobre o karma e nas conversas seguintes está aqui, organizado para quem for construir o jogo — e para não se perder o que não pode ser tirado.
+As ideias máximas do jogo. Este documento reúne o que eu, **Saulo Ramos Calderon**, concebi para o 1 Umbral: a visão, as regras em que o game inteiro é moldado, o sistema kármico, as dimensões, a inteligência dos NPCs e o modo de produção comunitária. Tudo o que falei no documento de conceito, no áudio sobre o karma e nas conversas seguintes está aqui, organizado para quem for construir o jogo — e para não se perder o que não pode ser tirado.
 
 - Autor: Saulo Ramos Calderon
 - Canal: [Espiritualidade com Simplicidade e Pé no Chão](https://www.youtube.com/@saulocalderon) (@saulocalderon)
@@ -20,7 +20,7 @@ Documentos relacionados:
 
 ## Regras fundamentais (imutáveis)
 
-O Umbral inteiro é moldado em cima destas regras. Elas não podem ser removidas. Podem ser aprofundadas, calibradas e detalhadas, mas o princípio de cada uma permanece.
+O 1 Umbral inteiro é moldado em cima destas regras. Elas não podem ser removidas. Podem ser aprofundadas, calibradas e detalhadas, mas o princípio de cada uma permanece.
 
 ### Regra 1 — Você nasce aleatoriamente
 
@@ -64,18 +64,18 @@ O jogador pode seguir o caminho do crime ou o caminho ético. O jogo não conver
 
 ### Regra 11 — Projeto aberto, gratuito e sem fins lucrativos
 
-O Umbral é um projeto comunitário, de código aberto, sem fins lucrativos e 100% gratuito. A autoria da obra é minha; a construção é de quem quiser contribuir. Ser código aberto não tira a autoria.
+O 1 Umbral é um projeto comunitário, de código aberto, sem fins lucrativos e 100% gratuito. A autoria da obra é minha; a construção é de quem quiser contribuir. Ser código aberto não tira a autoria.
 
 
-### Regra 12 — Umbral é um jogo online
+### Regra 12 — 1 Umbral é um jogo online
 
-Umbral é um jogo online: os jogadores se conectam e compartilham o mesmo mundo. O magnetismo, as ações e as reações não acontecem só entre o jogador e os NPCs: elas atravessam as pessoas reais que estão no mesmo plano. O mundo compartilhado é o desenho do jogo, não um extra opcional.
+1 Umbral é um jogo online: os jogadores se conectam e compartilham o mesmo mundo. O magnetismo, as ações e as reações não acontecem só entre o jogador e os NPCs: elas atravessam as pessoas reais que estão no mesmo plano. O mundo compartilhado é o desenho do jogo, não um extra opcional.
 
 ---
 
 ## Pilares e visão
 
-Concebi o Umbral como uma ferramenta de educação espiritual para o mundo. O objetivo é mostrar, na prática, a lei de causa e efeito: cada ação tem consequência, e essas consequências acompanham o espírito ao longo das existências.
+Concebi o 1 Umbral como uma ferramenta de educação espiritual para o mundo. O objetivo é mostrar, na prática, a lei de causa e efeito: cada ação tem consequência, e essas consequências acompanham o espírito ao longo das existências.
 
 O cenário do plano físico é a São Paulo real — Avenida Paulista, Liberdade, subidas de morro, estradas — num mundo aberto realista, no padrão de liberdade dos grandes jogos do gênero, com outro propósito: o jogador testa o caráter em situações reconhecíveis e vê o resultado moral e espiritual disso.
 
@@ -125,7 +125,7 @@ A arquitetura, o protótipo, o esquema de resposta e o modo como as situações 
 
 ## Produção comunitária
 
-O Umbral é construído com voluntários: programadores (Unreal Engine 5 / C++), modeladores, texturistas, e também quem não programa. Quem não programa escreve diálogos, situações e reações emocionais, no [modelo em `docs/ideias/`](docs/ideias/MODELO.md). Esse material alimenta o comportamento dos NPCs. Haverá Discord e encontros; a audiência também testa as primeiras versões.
+O 1 Umbral é construído com voluntários: programadores (Unreal Engine 5 / C++), modeladores, texturistas, e também quem não programa. Quem não programa escreve diálogos, situações e reações emocionais, no [modelo em `docs/ideias/`](docs/ideias/MODELO.md). Esse material alimenta o comportamento dos NPCs. Haverá Discord e encontros; a audiência também testa as primeiras versões.
 
 A primeira plataforma é o Windows. A base prevista: Unreal Engine 5, Blender, OpenStreetMap / Cesium, MetaHuman, Epic Online Services, IA para NPCs, Git com Git LFS. Assets da Epic (Fab, Megascans, MetaHuman) não entram no repositório público. A licença do código é a MIT.
 
@@ -150,4 +150,4 @@ Estas perguntas ficam em aberto de propósito. Não se preenche o que eu ainda n
 
 ---
 
-*Umbral — Briefing · Saulo Ramos Calderon · v1.0 · 6 de dezembro de 2026*
+*1 Umbral — Briefing · Saulo Ramos Calderon · v1.0 · 6 de dezembro de 2026*

@@ -1,6 +1,6 @@
 🇧🇷 Português | 🇺🇸 [English](ABOUT.en.md)
 
-# Sobre o Umbral
+# Sobre o 1 Umbral
 
 Quem criou o jogo, para que ele existe, quais são as ideias que não podem se perder, e como a comunidade pode deixá-lo muito bem feito.
 
@@ -8,7 +8,7 @@ Quem criou o jogo, para que ele existe, quais são as ideias que não podem se p
 
 ## Quem criou
 
-**Saulo Ramos Calderon** é o autor do Umbral e criador do canal no YouTube [Espiritualidade com Simplicidade e Pé no Chão](https://www.youtube.com/@saulocalderon) (@saulocalderon). Em dezembro de 2026, o canal tem cerca de **325 mil inscritos**. Nele, Saulo fala de espiritualidade de um jeito simples e com o pé no chão.
+**Saulo Ramos Calderon** é o autor do 1 Umbral e criador do canal no YouTube [Espiritualidade com Simplicidade e Pé no Chão](https://www.youtube.com/@saulocalderon) (@saulocalderon). Em dezembro de 2026, o canal tem cerca de **325 mil inscritos**. Nele, Saulo fala de espiritualidade de um jeito simples e com o pé no chão.
 
 Nasceu em Santos (SP) e vive em São Paulo.
 
@@ -20,7 +20,7 @@ Canal: [https://www.youtube.com/@saulocalderon](https://www.youtube.com/@sauloca
 
 ## Objetivos
 
-O Umbral foi concebido como uma **ferramenta de educação espiritual para o mundo**, não como um produto para vender:
+O 1 Umbral foi concebido como uma **ferramenta de educação espiritual para o mundo**, não como um produto para vender:
 
 - Ser **100% gratuito**, de **código aberto** e **sem fins lucrativos**.
 - Mostrar, na prática, a **lei de causa e efeito**: cada escolha gera uma consequência que não termina com a morte.
@@ -50,7 +50,7 @@ Existem **três tipos de karma**. Até aqui está descrito o primeiro, o **karma
 
 ---
 
-## Como deixar o Umbral muito bem feito
+## Como deixar o 1 Umbral muito bem feito
 
 Um jogo com este alcance só fica bom se a qualidade for um hábito, não um retoque no fim. O plano abaixo é o jeito inteligente de construir: fatia pequena e completa, padrão alto, e crescimento em fases.
 
@@ -116,4 +116,4 @@ Nenhuma fase acima autoriza furar uma regra imutável para “ir mais rápido”
 
 Quer construir isso junto? Comece pelo [guia do desenvolvedor](GUIA-DO-DESENVOLVEDOR.md) e pelo [Briefing](../BRIEFING.md).
 
-*Umbral — Sobre o projeto · Saulo Ramos Calderon e comunidade · 6 de dezembro de 2026*
+*1 Umbral — Sobre o projeto · Saulo Ramos Calderon e comunidade · 6 de dezembro de 2026*

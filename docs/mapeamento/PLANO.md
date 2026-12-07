@@ -229,7 +229,7 @@ Zonas da cidade, na ordem de trabalho proposta: **Centro** (Sé) → **Oeste/Sul
 
 - **Rodar os scripts** e conferir números de uma subprefeitura que você conhece.
 - **Caminhar e descrever** um trecho de rua, no formato do [caminhamento da Paulista](CAMINHAMENTO-PAULISTA.md): o que tem em cada esquina, marcos, comércio, clima do lugar.
-- **Mapear no OpenStreetMap** (vielas, nomes de rua, alturas) — isso ajuda o Umbral e a cidade toda. Respeite as regras do OSM: nada copiado do Google.
+- **Mapear no OpenStreetMap** (vielas, nomes de rua, alturas) — isso ajuda o 1 Umbral e a cidade toda. Respeite as regras do OSM: nada copiado do Google.
 - **Fotos próprias** de fachadas e materiais (com licença CC0 ou CC BY), para a Etapa 2.
 - **Modelar marcos** no Blender com licença livre.
 - Nunca envie dados baixados, assets pagos ou da Epic, nem chaves, para o repositório.

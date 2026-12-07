@@ -2,22 +2,22 @@
 
 # IA dos NPCs
 
-Arquitetura para os personagens não-jogadores do **Umbral** deixarem de ser só uma coisa mecânica. A inteligência artificial entra no controle dos NPCs e na análise das personalidades — diálogo, decisão e a forma como cada um reage ao magnetismo do jogador. Vamos usar a API do Grok, da xAI, com a chave que eu, **Saulo Ramos Calderon**, fornecer. Nenhuma chave entra no repositório.
+Arquitetura para os personagens não-jogadores do **1 Umbral** deixarem de ser só uma coisa mecânica. A inteligência artificial entra no controle dos NPCs e na análise das personalidades — diálogo, decisão e a forma como cada um reage ao magnetismo do jogador. Vamos usar a API do Grok, da xAI, com a chave que eu, **Saulo Ramos Calderon**, fornecer. Nenhuma chave entra no repositório.
 
 - Autor: Saulo Ramos Calderon
 - São Paulo, 6 de dezembro de 2026
 - Versão: 1.0
-- Ver também: [Briefing do Umbral](../../BRIEFING.md) e [Sistema kármico](sistema-karmico.md)
+- Ver também: [Briefing do 1 Umbral](../../BRIEFING.md) e [Sistema kármico](sistema-karmico.md)
 
 ---
 
 ## 1. Propósito
 
-O mundo do Umbral é a São Paulo real, e as pessoas nesse mundo precisam reagir como gente: lembrar do que o jogador fez, sentir o magnetismo que ele emite, mudar de opinião, ter virtudes e falhas. Se o NPC só repetir uma árvore de falas, a lição de causa e efeito esfria.
+O mundo do 1 Umbral é a São Paulo real, e as pessoas nesse mundo precisam reagir como gente: lembrar do que o jogador fez, sentir o magnetismo que ele emite, mudar de opinião, ter virtudes e falhas. Se o NPC só repetir uma árvore de falas, a lição de causa e efeito esfria.
 
 Ao mesmo tempo, o jogo não pode parar a cada frase esperando um servidor, nem gastar sem controle. Por isso a IA é **híbrida**: o Unreal resolve o instante a instante; o modelo resolve fala, decisão e análise de personalidade, em chamado assíncrono, com cache e limite de uso.
 
-As situações, os diálogos e as reações escritas pela comunidade em [`docs/ideias/`](../ideias/MODELO.md) alimentam esse sistema. Não substituem o modelo: dão a ele o tom do Umbral e exemplos do que é uma boa reação neste jogo.
+As situações, os diálogos e as reações escritas pela comunidade em [`docs/ideias/`](../ideias/MODELO.md) alimentam esse sistema. Não substituem o modelo: dão a ele o tom do 1 Umbral e exemplos do que é uma boa reação neste jogo.
 
 ---
 
@@ -286,8 +286,8 @@ O Unreal só aceita `acao` que esteja numa lista permitida daquela cena. Se o mo
 Sistema (resumo do tom; o texto final pode viver em arquivo de configuração, não precisa estar hardcoded):
 
 ```text
-Você é a inteligência que interpreta um NPC do jogo Umbral, de Saulo Ramos Calderon.
-O Umbral é uma ferramenta de educação espiritual: ações e reações, causa e efeito.
+Você é a inteligência que interpreta um NPC do jogo 1 Umbral, de Saulo Ramos Calderon.
+O 1 Umbral é uma ferramenta de educação espiritual: ações e reações, causa e efeito.
 Responda somente com o JSON pedido, em português do Brasil.
 
 Regras:
@@ -345,4 +345,4 @@ Consequências de design, independentes do preço exato:
 
 ---
 
-*Umbral — IA dos NPCs · Saulo Ramos Calderon · v1.0 · 6 de dezembro de 2026*
+*1 Umbral — IA dos NPCs · Saulo Ramos Calderon · v1.0 · 6 de dezembro de 2026*

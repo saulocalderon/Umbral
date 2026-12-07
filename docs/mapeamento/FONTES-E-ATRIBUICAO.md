@@ -2,11 +2,11 @@
 
 # Fontes de dados e atribuição
 
-Licenças verificadas em dezembro de 2026. O **código** do Umbral é MIT. Os **dados** de cada fonte seguem a licença própria, que vale também para o que for derivado deles (malhas, plantas, alturas). Antes de republicar qualquer recorte, confira de novo a licença na fonte.
+Licenças verificadas em dezembro de 2026. O **código** do 1 Umbral é MIT. Os **dados** de cada fonte seguem a licença própria, que vale também para o que for derivado deles (malhas, plantas, alturas). Antes de republicar qualquer recorte, confira de novo a licença na fonte.
 
 ## Resumo
 
-| Fonte | O que tem | Licença | Uso no Umbral |
+| Fonte | O que tem | Licença | Uso no 1 Umbral |
 |---|---|---|---|
 | **GeoSampa — edificações** (`geoportal:edificacao`, WFS) | ~2,8 milhões de plantas de edificações com altura medida, município inteiro | **CC BY-SA 4.0** (Prefeitura de São Paulo, processo SEI 6066.2020/0003044-4) | **Pode entrar no jogo**, com atribuição. Tudo que for derivado (malhas, camadas) fica em **CC BY-SA 4.0**. |
 | GeoSampa — limites, favelas, lotes, calçadas, árvores, MDT/MDS | Subprefeituras, distritos, favelas (HABISP), quadras, relevo etc. | CC BY-SA 4.0 (mesma política do GeoSampa; conferir cada camada) | Pode entrar, com atribuição. |

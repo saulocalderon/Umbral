@@ -2,7 +2,7 @@
 
 # Caminhamento geral: Paulista inteira, descidas e corredor até Heliópolis
 
-Referência de level design para o Umbral.  
+Referência de level design para o 1 Umbral.  
 Data: 6 de dezembro de 2026 (America/Sao_Paulo).  
 Fontes: OpenStreetMap (ODbL, extraído neste mesmo dia), Wikivoyage, roteiros culturais públicos, GeoSampa, páginas oficiais dos equipamentos.  
 Este texto descreve o que existe e o caráter de cada trecho. Não é um convite a estereotipar ninguém, sobretudo nas comunidades.
@@ -13,7 +13,7 @@ Este caminhamento é o desenho do mundo que vamos imitar. Os arquivos citados (`
 
 ## 1. Alguém já fez São Paulo em 3D ou em jogo?
 
-Sim, várias vezes — quase sempre como referência, quase nunca como coisa que a gente possa jogar no Umbral.
+Sim, várias vezes — quase sempre como referência, quase nunca como coisa que a gente possa jogar no 1 Umbral.
 
 ### Dados e visualizações oficiais / abertas
 
@@ -32,13 +32,13 @@ Sim, várias vezes — quase sempre como referência, quase nunca como coisa que
 ### Jogos, mods e mapas ilustrados
 
 - **Microsoft Flight Simulator** — “São Paulo – Av. Paulista + Bairros próximos” (rodukao, ~1,2 GB, fotogrametria). Qualidade aérea boa, vista de cima. **Não pode** ser copiado para o Unreal (licença do addon +, em geral, origem em fotogrametria comercial).
-- **Cities: Skylines** — asset “Avenida Paulista” (Ubira) e mapas de São Paulo no Workshop; há também recriações 1:1 de fãs (ex.: relatos no Reddit). Úteis para olhar o traçado. Mods da Paradox não se reutilizam no Umbral.
+- **Cities: Skylines** — asset “Avenida Paulista” (Ubira) e mapas de São Paulo no Workshop; há também recriações 1:1 de fãs (ex.: relatos no Reddit). Úteis para olhar o traçado. Mods da Paradox não se reutilizam no 1 Umbral.
 - **GTA San Andreas / MTA** — projetos “GTA São Paulo” (Vice Modding e outros). Recriam a cidade em estilo GTA, mas usam propriedade da Rockstar e mods de terceiros. **Proibido** importar. Só inspiração de “como a cidade vira jogo”.
 - **Roblox** — experiências “São Paulo, Avenida Paulista” e o Metaverso Av. Paulista. Referência informal, assets presos à plataforma.
 - **Tiny SP** ([tinysp.vercel.app](https://tinysp.vercel.app/)): São Paulo em pixel art, inclusive a Paulista. Boa referência de síntese visual (o que é “ícone” o suficiente para caber num desenho). Conferir licença antes de copiar arte.
 - Mapas ilustrados e roteiros de turismo (Wikivoyage “São Paulo/Paulista”, São Paulo Secreto, guias da FIESP etc.): ótimos para listar os pontos, não são modelos 3D.
 
-**Conclusão:** ninguém entregou uma Paulista andável, aberta e licenciada no nível que o Umbral precisa. O que existe de mais aproveitável é o **próprio mapa oficial + OSM com alturas**. Os fotorealismos prontos (Google, MSFS, Sketchfab pago) ficam como recorte de estudo.
+**Conclusão:** ninguém entregou uma Paulista andável, aberta e licenciada no nível que o 1 Umbral precisa. O que existe de mais aproveitável é o **próprio mapa oficial + OSM com alturas**. Os fotorealismos prontos (Google, MSFS, Sketchfab pago) ficam como recorte de estudo.
 
 ---
 
@@ -198,7 +198,7 @@ Ao redor: o tecido formal do Sacomã, avenidas largas, subestação, borda de mu
 
 ## 6. Zonas de nascimento (spawn) — regra do nascimento aleatório (rascunho)
 
-A regra do Umbral é nascer sem memória da primeira vida, em condições sorteadas (lugar, família, classe). O “karma normal” que o Saulo descreveu — condições de nascimento e indução dos pais — **não é mais forte que a personalidade**, mas muda o começo: casa, risco, escola, visto da janela, tempo de deslocamento.
+A regra do 1 Umbral é nascer sem memória da primeira vida, em condições sorteadas (lugar, família, classe). O “karma normal” que o Saulo descreveu — condições de nascimento e indução dos pais — **não é mais forte que a personalidade**, mas muda o começo: casa, risco, escola, visto da janela, tempo de deslocamento.
 
 A proposta é **não sortear por metro quadrado** (isso faria todo mundo nascer no Ipiranga, que é grande e cheio de lote). Sortear **aproximando a população real**: quem mora em área densa e popular nasce mais vezes. Os pesos abaixo são um ponto de partida, para calibrar depois com setores censitários / camadas de densidade do GeoSampa.
 

@@ -1,10 +1,10 @@
 🇧🇷 [Português](GUIA-DO-DESENVOLVEDOR.md) | 🇺🇸 English
 
-# Developer guide — Umbral
+# Developer guide — 1 Umbral
 
 Everything you need to join the project, install the tools, contribute, and respect the rules that hold the game together.
 
-Umbral is a free, open-source, non-profit open-world game, conceived as a tool for spiritual education. The primary platform for development and builds is **Windows**. Documentation, Blender art, and design ideas are welcome in any language, and also from macOS or Linux.
+1 Umbral is a free, open-source, non-profit open-world game, conceived as a tool for spiritual education. The primary platform for development and builds is **Windows**. Documentation, Blender art, and design ideas are welcome in any language, and also from macOS or Linux.
 
 We accept contributions in **Portuguese or English**.
 
@@ -26,7 +26,7 @@ We accept contributions in **Portuguese or English**.
 
 ## 1. Quick overview and immutable rules
 
-Start with the **[Umbral Briefing](../BRIEFING.en.md)**. It holds the game’s core ideas and the **12 fundamental (immutable) rules** on which the whole of Umbral is built.
+Start with the **[1 Umbral Briefing](../BRIEFING.en.md)**. It holds the game’s core ideas and the **12 fundamental (immutable) rules** on which the whole of 1 Umbral is built.
 
 Every contribution — code, Blueprint, art, audio, situation, or dialogue — **must respect those rules**. They can be deepened and calibrated, but the principle of each one stays. In short:
 
@@ -146,7 +146,7 @@ Docs: [Install Unreal Engine](https://dev.epicgames.com/documentation/en-us/unre
 
 ### 3.3 Visual Studio (C++)
 
-Umbral will be a **C++ and Blueprint** project. People who only write situations or model in Blender do not need Visual Studio. Anyone who opens the `.uproject` to program or to generate project files does.
+1 Umbral will be a **C++ and Blueprint** project. People who only write situations or model in Blender do not need Visual Studio. Anyone who opens the `.uproject` to program or to generate project files does.
 
 Official source, checked on 6 December 2026: [Setting Up Visual Studio for Unreal Engine](https://dev.epicgames.com/documentation/en-us/unreal-engine/setting-up-visual-studio-development-environment-for-cplusplus-projects-in-unreal-engine).
 
@@ -160,7 +160,7 @@ The Community edition is free and sufficient.
 | 5.7 | VS 2022 is the default; VS 2026 is listed as experimental |
 | 5.8 or 5.9 | Current docs ask for **Visual Studio 2026** for general development (VS 2022 17.14+ still appears in the 5.8 table, with caveats). Recheck the official page when the version is pinned |
 
-The project is pinned to **UE 5.8**. Epic points to Visual Studio 2026 for general development on 5.8, but **Visual Studio 2022 Community 17.14** (MSVC 14.44 toolchain, workloads *Game development with C++* and *Desktop development with C++*) built the Umbral project successfully on UE 5.8.4 and is what the main project machine uses. Anyone who prefers VS 2026 should follow Epic official page. Do not mix toolchains on the same branch.
+The project is pinned to **UE 5.8**. Epic points to Visual Studio 2026 for general development on 5.8, but **Visual Studio 2022 Community 17.14** (MSVC 14.44 toolchain, workloads *Game development with C++* and *Desktop development with C++*) built the 1 Umbral project successfully on UE 5.8.4 and is what the main project machine uses. Anyone who prefers VS 2026 should follow Epic official page. Do not mix toolchains on the same branch.
 
 **Workloads** to tick in the installer (*Workloads* tab), matching what Epic asks for:
 
@@ -333,7 +333,7 @@ Do not invent karma types 2 and 3, extra names for the lower planes, or mechanic
 
 - C++ and Blueprints: at least one review from someone who knows the area, when the team can provide it.
 - Art and audio: check the license and the correct folder **before** merge.
-- Situations and dialogue: Umbral’s tone, cause and effect, and ethical care with dark scenes (educate, do not glorify).
+- Situations and dialogue: 1 Umbral’s tone, cause and effect, and ethical care with dark scenes (educate, do not glorify).
 - When CI exists (automated builds, lint, LFS checks), the PR needs to pass the checks.
 
 ---
@@ -341,8 +341,8 @@ Do not invent karma types 2 and 3, extra names for the lower planes, or mechanic
 ## 6. Rules
 
 1. **Respect the immutable rules in the [Briefing](../BRIEFING.en.md).** A contribution that weakens them does not land, however elegant the code is.
-2. **Code of conduct (summary).** Treat people with respect. There is no room for hate, harassment, discrimination, or personal attacks. Umbral is not a stage for proselytizing or imposing religion — not in the game, not in the repository, and not on the future Discord. Design disagreement is discussed on the merits, calmly.
-3. **Project brand.** The MIT license covers the code and associated documentation, under the terms in [LICENSE](../LICENSE). That does **not** authorize commercial use of the official *Umbral* name, brand, and identity as if they were yours: do not present a fork as “the” Umbral, do not sell the name, and do not use the channel’s or the game’s communication to look like the official project. Authorship of the work belongs to Saulo Ramos Calderon.
+2. **Code of conduct (summary).** Treat people with respect. There is no room for hate, harassment, discrimination, or personal attacks. 1 Umbral is not a stage for proselytizing or imposing religion — not in the game, not in the repository, and not on the future Discord. Design disagreement is discussed on the merits, calmly.
+3. **Project brand.** The MIT license covers the code and associated documentation, under the terms in [LICENSE](../LICENSE). That does **not** authorize commercial use of the official *1 Umbral* name, brand, and identity as if they were yours: do not present a fork as “the” 1 Umbral, do not sell the name, and do not use the channel’s or the game’s communication to look like the official project. Authorship of the work belongs to Saulo Ramos Calderon.
 4. **License of contributions.** By contributing, you agree to license your contribution under the repository’s [MIT](../LICENSE) license.
 5. **Credit.** Contributors keep their credit. Names go into the game credits and into Git history. Do not erase someone else’s authorship. Do not commit under another person’s name.
 
@@ -392,7 +392,7 @@ Do not commit `Binaries/`, `Intermediate/`, `Saved/`, `DerivedDataCache/`, `Buil
 
 Everyone uses the same UE version, the one the `.uproject` declares. Do not “upgrade the engine on your PC” and commit the project on a new version without team agreement.
 
-### 7.7 Sensitive themes and Umbral content
+### 7.7 Sensitive themes and 1 Umbral content
 
 The game deals with crime, death, the Umbral (a dense lower astral plane), *falanges* (phalanxes / factions), and hard tasks. That exists to **educate** about cause and effect, not to **glorify** harm, violence, or humiliation.
 
@@ -529,4 +529,4 @@ No. The author has not detailed them yet. The Briefing asks that they not be inv
 
 If this guide does not cover your question, open an issue. If the question is about a game rule, the document that prevails is the [Briefing](../BRIEFING.en.md).
 
-*Umbral — Developer guide · Project community · 6 December 2026*
+*1 Umbral — Developer guide · Project community · 6 December 2026*

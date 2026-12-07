@@ -1,13 +1,13 @@
 🇧🇷 Português | 🇺🇸 [English](ROADMAP.en.md)
 
-# Roadmap do Umbral
+# Roadmap do 1 Umbral
 
 > [!IMPORTANT]
 > **Prioridade atual: Etapa 1 — mapear a cidade de São Paulo inteira.** O foco total do projeto agora é só o [mapeamento](docs/mapeamento/PLANO.md). Pull requests de mapeamento são bem-vindos. Contribuições de outras features (jogabilidade, personagens, IA de NPCs, sincronização com a cidade real, votação, o nível da Paulista) esperam até o mapeamento terminar.
 >
 > Neste momento estamos mapeando São Paulo com as ferramentas já em uso: GeoSampa, Google Open Buildings, OpenStreetMap, os scripts em Python de [`Tools/city`](Tools/city/) e Cesium no Unreal Engine 5.8, entre outras. Estamos à procura de ferramentas novas e de ideias para o mapeamento: se você tiver uma sugestão, abra uma [issue](https://github.com/saulocalderon/Umbral/issues/new) ou uma [discussão](https://github.com/saulocalderon/Umbral/discussions).
 
-O Umbral vai ser construído por etapas. Cada etapa só começa quando a anterior estiver bem estudada. As regras fundamentais do [Briefing](BRIEFING.md) valem para todas.
+O 1 Umbral vai ser construído por etapas. Cada etapa só começa quando a anterior estiver bem estudada. As regras fundamentais do [Briefing](BRIEFING.md) valem para todas.
 
 ## Etapa 1 — Mapear a cidade (etapa atual, foco total)
 
@@ -43,4 +43,4 @@ A ideia é que algumas coisas do jogo acompanhem a São Paulo de verdade, a part
 - **Movimentação:** os ônibus em tempo real da SPTrans (API Olho Vivo) e os horários (GTFS) do metrô e da CPTM, para o trânsito e o transporte do jogo seguirem a cidade.
 - **Clima e hora:** chuva, temperatura, dia e noite iguais aos de São Paulo naquele momento.
 - **Segurança:** estatísticas de criminalidade por região da Secretaria da Segurança Pública (SSP-SP) para definir o risco de ataque em cada lugar.
-- **Política dentro do jogo:** os jogadores votam, no próprio jogo, em vereadores e em um prefeito **do Umbral**. As decisões desses eleitos mudam a cidade (saúde, polícia, impostos) e têm consequências kármicas. **Partidos e candidatos reais ficam de fora**, para a comunidade continuar apartidária e o jogo não virar briga política.
+- **Política dentro do jogo:** os jogadores votam, no próprio jogo, em vereadores e em um prefeito **do 1 Umbral**. As decisões desses eleitos mudam a cidade (saúde, polícia, impostos) e têm consequências kármicas. **Partidos e candidatos reais ficam de fora**, para a comunidade continuar apartidária e o jogo não virar briga política.

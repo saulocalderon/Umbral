@@ -1,13 +1,13 @@
 🇧🇷 Português | 🇺🇸 [English](README.en.md)
 
-# Umbral
+# 1 Umbral
 
 > [!IMPORTANT]
 > **Prioridade atual: Etapa 1 — mapear a cidade de São Paulo inteira.** O foco total do projeto agora é só o [mapeamento](docs/mapeamento/PLANO.md). Pull requests de mapeamento são bem-vindos. Contribuições de outras features (jogabilidade, personagens, IA de NPCs, sincronização com a cidade real, votação, o nível da Paulista) esperam até o mapeamento terminar.
 >
 > Neste momento estamos mapeando São Paulo com as ferramentas já em uso: GeoSampa, Google Open Buildings, OpenStreetMap, os scripts em Python de [`Tools/city`](Tools/city/) e Cesium no Unreal Engine 5.8, entre outras. Estamos à procura de ferramentas novas e de ideias para o mapeamento: se você tiver uma sugestão, abra uma [issue](https://github.com/saulocalderon/Umbral/issues/new) ou uma [discussão](https://github.com/saulocalderon/Umbral/discussions).
 
-> **[Briefing do Umbral](BRIEFING.md)** — as ideias máximas do jogo e as **regras fundamentais (imutáveis)** em que ele é todo moldado.
+> **[Briefing do 1 Umbral](BRIEFING.md)** — as ideias máximas do jogo e as **regras fundamentais (imutáveis)** em que ele é todo moldado.
 >
 > **[Guia do desenvolvedor](docs/GUIA-DO-DESENVOLVEDOR.md)** — o que instalar, como participar, regras e cuidados. Leia este guia antes de clonar o projeto para programar.
 >
@@ -15,9 +15,9 @@
 >
 > **[Roadmap](ROADMAP.md)** — as etapas do projeto. Etapa atual: **mapear a cidade de São Paulo inteira** ([mapeamento](docs/mapeamento/README.md)).
 
-Umbral é um jogo de mundo aberto, gratuito, de código aberto e sem fins lucrativos, concebido como uma ferramenta de educação espiritual. Nele, o jogador vive sucessivas encarnações e experimenta, na prática, a lei de causa e efeito: cada escolha — honesta ou desonesta, paciente ou agressiva — gera consequências que não terminam com a morte. Essas consequências acompanham o espírito no Umbral, a região espiritual densa para onde seguem os que viveram em baixa vibração, influenciam o tempo de permanência ali e as condições da reencarnação seguinte. O progresso interior fica guardado no *paracérebro* (para-brain), o sistema que conserva as virtudes conquistadas de uma vida para outra, mesmo quando as condições materiais mudam por completo. O cenário é a São Paulo real, com destaque para a Avenida Paulista e o bairro da Liberdade.
+1 Umbral é um jogo de mundo aberto, gratuito, de código aberto e sem fins lucrativos, concebido como uma ferramenta de educação espiritual. Nele, o jogador vive sucessivas encarnações e experimenta, na prática, a lei de causa e efeito: cada escolha — honesta ou desonesta, paciente ou agressiva — gera consequências que não terminam com a morte. Essas consequências acompanham o espírito no Umbral, a região espiritual densa para onde seguem os que viveram em baixa vibração, influenciam o tempo de permanência ali e as condições da reencarnação seguinte. O progresso interior fica guardado no *paracérebro* (para-brain), o sistema que conserva as virtudes conquistadas de uma vida para outra, mesmo quando as condições materiais mudam por completo. O cenário é a São Paulo real, com destaque para a Avenida Paulista e o bairro da Liberdade.
 
-O Umbral é um jogo online: os jogadores se conectam e compartilham o mesmo mundo.
+O 1 Umbral é um jogo online: os jogadores se conectam e compartilham o mesmo mundo.
 
 O jogo não pretende converter ninguém nem impor uma religião. Ele oferece uma experiência em que o próprio jogador observa e sente os resultados das suas escolhas.
 
@@ -25,9 +25,9 @@ O projeto aceita contribuições em **português ou inglês**.
 
 ## Quem criou
 
-**Saulo Ramos Calderon** é o autor do Umbral e criador do canal no YouTube [Espiritualidade com Simplicidade e Pé no Chão](https://www.youtube.com/@saulocalderon) (@saulocalderon), com cerca de 325 mil inscritos (dezembro de 2026). Ele fala de espiritualidade de um jeito simples e com o pé no chão. Nasceu em Santos (SP) e vive em São Paulo. Já pensava neste jogo há bastante tempo; a ideia ganhou corpo durante uma live no canal.
+**Saulo Ramos Calderon** é o autor do 1 Umbral e criador do canal no YouTube [Espiritualidade com Simplicidade e Pé no Chão](https://www.youtube.com/@saulocalderon) (@saulocalderon), com cerca de 325 mil inscritos (dezembro de 2026). Ele fala de espiritualidade de um jeito simples e com o pé no chão. Nasceu em Santos (SP) e vive em São Paulo. Já pensava neste jogo há bastante tempo; a ideia ganhou corpo durante uma live no canal.
 
-A página **[Sobre o Umbral](docs/SOBRE.md)** conta quem ele é (só o que é público), os objetivos do projeto, as ideias do game e um plano concreto de como deixar o jogo muito bem feito.
+A página **[Sobre o 1 Umbral](docs/SOBRE.md)** conta quem ele é (só o que é público), os objetivos do projeto, as ideias do game e um plano concreto de como deixar o jogo muito bem feito.
 
 ## Mecânicas principais
 
@@ -66,9 +66,9 @@ O [documento de conceito](docs/README.md) descreve a visão, as mecânicas e o e
 
 ## Documentação
 
-- **[Briefing do Umbral](BRIEFING.md)** — ideias máximas e regras fundamentais que não podem ser tiradas
+- **[Briefing do 1 Umbral](BRIEFING.md)** — ideias máximas e regras fundamentais que não podem ser tiradas
 - **[Guia do desenvolvedor](docs/GUIA-DO-DESENVOLVEDOR.md)** — instalação, participação, regras e cuidados
-- **[Sobre o Umbral](docs/SOBRE.md)** — o criador, os objetivos, as ideias e como fazer o jogo bem feito
+- **[Sobre o 1 Umbral](docs/SOBRE.md)** — o criador, os objetivos, as ideias e como fazer o jogo bem feito
 - **[Roadmap](ROADMAP.md)** — etapas do projeto: 1) mapear a cidade, 2) padrões de aparência e proporção, 3) nascimento aleatório ponderado
 - [Mapeamento de São Paulo](docs/mapeamento/README.md) — plano, fontes e licenças, caminhamento da Paulista e rascunho do nascimento
 - [Sistema kármico](docs/design/sistema-karmico.md) — karma normal, nascimento, frequência e os oito planos
@@ -79,7 +79,7 @@ Em inglês: [README](README.en.md), [Briefing](BRIEFING.en.md), [Roadmap](ROADMA
 
 ## Como contribuir
 
-O Umbral é um projeto comunitário. Precisamos de:
+O 1 Umbral é um projeto comunitário. Precisamos de:
 
 - **programadores** (Unreal Engine 5 / C++)
 - **modeladores 3D** e **texturistas**
