@@ -42,6 +42,18 @@ Detalhes e textos de crédito em [FONTES-E-ATRIBUICAO.md](FONTES-E-ATRIBUICAO.md
 
 Volume estimado: os arquivos por subprefeitura somam algumas centenas de MB comprimidos. O notebook de referência (RTX 3070, 32 GB) só carrega a região perto do jogador; a cidade nunca fica toda na memória.
 
+## 3.1 Camada unificada de edificações (por subprefeitura)
+
+Script: [`Tools/city/camada_unificada.py`](../../Tools/city/camada_unificada.py). Gera um arquivo `.geojsonl.gz` por subprefeitura (EPSG:31983), com `fonte` e `licenca` em toda feição, mais `ATRIBUICAO.md`.
+
+1. **Cidade formal:** todas as edificações do GeoSampa (CC BY-SA 4.0).
+2. **Favelas (polígonos HABISP):** edificações do Google Open Buildings v3 com confiança ≥ 0,70, usadas sob a opção CC BY 4.0. Se o polígono do Google se sobrepõe a uma edificação do GeoSampa (≥ 30% da área ou centroide dentro), **vale o GeoSampa** e o do Google é descartado.
+3. **Alturas:** `altura_original_m` guarda o valor da fonte; `altura_corrigida_m` aplica a lista de correções (erro de vírgula de Aricanduva 5143 → 5,143 m; teto de 175 m nos três casos de Pinheiros até conferir; antenas e estruturas finas continuam com a altura, marcadas como mastro em `correcao`). Nos polígonos do Google a altura é estimada pelo Open Buildings 2.5D Temporal (média da favela em 2023) ou 7,5 m. A fonte nunca é editada.
+4. **Preenchimento procedural por favela** (`favelas-preenchimento-procedural.csv`): onde ainda faltam construções, o arquivo guarda quantas gerar e com quais parâmetros: 0,6 construção por domicílio, ocupação de 65% do terreno, pegada típica de 42 m², altura média da favela (padrão 7,5 m), vielas de 1 a 2 m.
+5. **Licença:** o resultado é CC BY-SA 4.0 (o CC BY do Google pode entrar numa obra CC BY-SA). O OSM (ODbL) **não** entra nesta camada.
+
+Estado: o script foi testado com dados sintéticos e o lado Google já foi gerado (193.350 edificações com confiança ≥ 0,70 dentro das favelas). A junção com os 2.817.745 prédios do GeoSampa e os números finais por subprefeitura serão publicados aqui depois da execução completa.
+
 ## 4. Cobertura por subprefeitura
 
 Inventário completo do GeoSampa (`geoportal:edificacao`), baixado em 6 de dezembro de 2026: **2.817.745 edificações, 98 % com altura**. Cada prédio é atribuído à subprefeitura pelo centroide, usando os limites oficiais **sem simplificação** (veja "Correção de borda" abaixo). A coluna "Favelas c/ ocupação < 25 %" conta as favelas da camada HABISP em que as plantas do GeoSampa cobrem menos de 25 % do polígono.

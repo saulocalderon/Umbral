@@ -13,6 +13,7 @@ Scripts pequenos (licença MIT, como o resto do código) que baixam e organizam 
 | `favelas_temporal.py` | Estima construções, área construída e altura média dentro de cada favela com o Google Open Buildings 2.5D Temporal (Sentinel-2, 2016–2023), lendo só as janelas necessárias dos GeoTIFFs na nuvem. | CC BY 4.0 ou ODbL — Google |
 | `favelas_contagens.py` | Compara, por favela, quantas construções cada fonte enxerga (GeoSampa, OSM, Microsoft, Google, Google 2.5D) contra os domicílios da camada HABISP. | só números (contagens) |
 | `osm_baixar.py` | Baixa um retângulo do OpenStreetMap em ladrilhos (API 0.6) e gera `buildings.geojson`, `roads.geojson` e `contagem.json`. | ODbL 1.0 — © colaboradores do OpenStreetMap |
+| `camada_unificada.py` | Junta GeoSampa (cidade formal) e Google Open Buildings v3 ≥ 0,70 (dentro das favelas, GeoSampa tem prioridade), com `fonte`, alturas corrigidas e parâmetros de preenchimento procedural por favela; um arquivo por subprefeitura. | CC BY-SA 4.0 (resultado) |
 
 Requisitos: Python 3.9+ e `numpy` (os scripts de reatribuição e de favelas também pedem `shapely` 2.x e `pyproj`; `rasterio` e `pandas` para `favelas_temporal.py` e `favelas_contagens.py`; `osmium` para `osm_predios.py`) (o Python que vem com o Blender serve: `D:\Apps\Blender\5.3\python\bin\python.exe`).
 

@@ -39,6 +39,18 @@ The City Hall 3D survey dates from 2017 (with a new flight and laser profiling i
 5. **Generate in Unreal:** convert to a local frame (origin near Praça Oswaldo Cruz), extrude footprints with PCG in World Partition cells, with Nanite and HLOD; DTM terrain; hand-modelled landmarks.
 6. **Patterns (Stage 2):** derive façade types, materials and density per area from the stats.
 
+## 3.1 Unified building layer (per subprefeitura)
+
+Script: [`Tools/city/camada_unificada.py`](../../Tools/city/camada_unificada.py). It writes one `.geojsonl.gz` per subprefeitura (EPSG:31983), with `fonte` (source) and `licenca` (license) on every feature, plus `ATRIBUICAO.md`.
+
+1. **Formal city:** every GeoSampa building (CC BY-SA 4.0).
+2. **Favelas (HABISP polygons):** Google Open Buildings v3 footprints with confidence ≥ 0.70, used under the CC BY 4.0 option. If a Google polygon overlaps a GeoSampa building (≥ 30% of its area, or centroid inside), **GeoSampa wins** and the Google one is dropped.
+3. **Heights:** `altura_original_m` keeps the source value; `altura_corrigida_m` applies the corrections list (Aricanduva comma error 5143 → 5.143 m; 175 m cap on the three Pinheiros cases until checked; antennas and thin structures keep their height, tagged as masts in `correcao`). Google polygons get a height from Open Buildings 2.5D Temporal (favela mean, 2023) or 7.5 m. The source is never edited.
+4. **Procedural fill per favela** (`favelas-preenchimento-procedural.csv`): where buildings are still missing, the file stores how many to generate and the parameters: 0.6 buildings per household, 65% site coverage, 42 m² typical footprint, favela mean height (default 7.5 m), 1–2 m alleys.
+5. **License:** the result is CC BY-SA 4.0 (CC BY Google data can be included in a CC BY-SA work). OSM (ODbL) is **not** part of this layer.
+
+Status: the script was tested on synthetic data and the Google side is already built (193,350 buildings with confidence ≥ 0.70 inside favelas). The merge with the 2,817,745 GeoSampa buildings and the final per-subprefeitura numbers will be published here after the full run.
+
 ## 4. Coverage by subprefeitura
 
 Full GeoSampa inventory (`geoportal:edificacao`), downloaded on 6 December 2026: **2,817,745 buildings, 98 % with height**. Each building is assigned to a subprefeitura by its centroid against the official boundaries **without simplification**. Number format in the tables is Brazilian (`1.000` = one thousand, `4,0` = 4.0).
