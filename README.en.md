@@ -2,6 +2,11 @@
 
 # Umbral
 
+> [!IMPORTANT]
+> **Current priority: Stage 1 — map the entire city of São Paulo.** The project's total focus right now is only the [mapping](docs/mapeamento/PLAN.en.md). Mapping pull requests are welcome. Contributions for other features (gameplay, characters, NPC AI, syncing with the real city, voting, the Paulista level) wait until mapping is complete.
+>
+> Right now we are only mapping São Paulo, with the tools already in use: GeoSampa, Google Open Buildings, OpenStreetMap, the Python scripts in [`Tools/city`](Tools/city/) and Cesium in Unreal Engine 5.8, among others. We are looking for new tools and ideas for the mapping: if you have a suggestion, please open an [issue](https://github.com/saulocalderon/Umbral/issues/new) or a [discussion](https://github.com/saulocalderon/Umbral/discussions).
+
 > **[Umbral Briefing](BRIEFING.en.md)** — the game’s core ideas and the **fundamental (immutable) rules** on which it is entirely built.
 >
 > **[Developer guide](docs/DEVELOPER-GUIDE.md)** — what to install, how to take part, rules, and careful notes. Read this guide before you clone the project to program.

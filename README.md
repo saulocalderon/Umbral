@@ -2,6 +2,11 @@
 
 # Umbral
 
+> [!IMPORTANT]
+> **Prioridade atual: Etapa 1 — mapear a cidade de São Paulo inteira.** O foco total do projeto agora é só o [mapeamento](docs/mapeamento/PLANO.md). Pull requests de mapeamento são bem-vindos. Contribuições de outras features (jogabilidade, personagens, IA de NPCs, sincronização com a cidade real, votação, o nível da Paulista) esperam até o mapeamento terminar.
+>
+> Neste momento estamos mapeando São Paulo com as ferramentas já em uso: GeoSampa, Google Open Buildings, OpenStreetMap, os scripts em Python de [`Tools/city`](Tools/city/) e Cesium no Unreal Engine 5.8, entre outras. Estamos à procura de ferramentas novas e de ideias para o mapeamento: se você tiver uma sugestão, abra uma [issue](https://github.com/saulocalderon/Umbral/issues/new) ou uma [discussão](https://github.com/saulocalderon/Umbral/discussions).
+
 > **[Briefing do Umbral](BRIEFING.md)** — as ideias máximas do jogo e as **regras fundamentais (imutáveis)** em que ele é todo moldado.
 >
 > **[Guia do desenvolvedor](docs/GUIA-DO-DESENVOLVEDOR.md)** — o que instalar, como participar, regras e cuidados. Leia este guia antes de clonar o projeto para programar.

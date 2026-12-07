@@ -2,6 +2,11 @@
 
 # Como contribuir
 
+> [!IMPORTANT]
+> **Prioridade atual: Etapa 1 — mapear a cidade de São Paulo inteira.** O foco total do projeto agora é só o [mapeamento](docs/mapeamento/PLANO.md). Pull requests de mapeamento são bem-vindos. Contribuições de outras features (jogabilidade, personagens, IA de NPCs, sincronização com a cidade real, votação, o nível da Paulista) esperam até o mapeamento terminar.
+>
+> Neste momento estamos mapeando São Paulo com as ferramentas já em uso: GeoSampa, Google Open Buildings, OpenStreetMap, os scripts em Python de [`Tools/city`](Tools/city/) e Cesium no Unreal Engine 5.8, entre outras. Estamos à procura de ferramentas novas e de ideias para o mapeamento: se você tiver uma sugestão, abra uma [issue](https://github.com/saulocalderon/Umbral/issues/new) ou uma [discussão](https://github.com/saulocalderon/Umbral/discussions).
+
 Obrigado por querer ajudar a construir o Umbral. Este é um projeto comunitário, gratuito e sem fins lucrativos. Aceitamos contribuições em **português ou inglês**.
 
 O guia completo — o que instalar, hardware, papéis, fluxo de pull request, regras e cuidados críticos — está no **[Guia do desenvolvedor](docs/GUIA-DO-DESENVOLVEDOR.md)**. Leia-o antes de um trabalho grande. Este arquivo é só o atalho.
