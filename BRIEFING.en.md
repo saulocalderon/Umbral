@@ -1,8 +1,8 @@
 🇧🇷 [Português](BRIEFING.md) | 🇺🇸 English
 
-# 1 Umbral Briefing
+# 1brau Briefing
 
-The core ideas of the game. This document gathers what I, **Saulo Ramos Calderon**, conceived for 1 Umbral: the vision, the rules on which the whole game is shaped, the karmic system, the dimensions, the intelligence of the NPCs, and the community way of making it. Everything I said in the concept document, in the audio about karma, and in the conversations that followed is here, organized for anyone who will build the game — and so that what must not be taken away is not lost.
+The core ideas of the game. This document gathers what I, **Saulo Ramos Calderon**, conceived for 1brau: the vision, the rules on which the whole game is shaped, the karmic system, the dimensions, the intelligence of the NPCs, and the community way of making it. Everything I said in the concept document, in the audio about karma, and in the conversations that followed is here, organized for anyone who will build the game — and so that what must not be taken away is not lost.
 
 - Author: Saulo Ramos Calderon
 - Channel: [Espiritualidade com Simplicidade e Pé no Chão](https://www.youtube.com/@saulocalderon) (“Spirituality with Simplicity and Feet on the Ground”, @saulocalderon)
@@ -20,7 +20,7 @@ Related documents:
 
 ## Fundamental (immutable) rules
 
-The whole of 1 Umbral is shaped on top of these rules. They cannot be removed. They may be deepened, calibrated, and detailed, but the principle of each one remains.
+The whole of 1brau is shaped on top of these rules. They cannot be removed. They may be deepened, calibrated, and detailed, but the principle of each one remains.
 
 ### Rule 1 — You are born at random
 
@@ -64,18 +64,18 @@ The player may follow the path of crime or the ethical path. The game does not c
 
 ### Rule 11 — An open, free, and non-profit project
 
-1 Umbral is a community project, open source, non-profit, and 100% free. Authorship of the work is mine; the building is for anyone who wants to contribute. Being open source does not take authorship away.
+1brau is a community project, open source, non-profit, and 100% free. Authorship of the work is mine; the building is for anyone who wants to contribute. Being open source does not take authorship away.
 
 
-### Rule 12 — 1 Umbral is an online game
+### Rule 12 — 1brau is an online game
 
-1 Umbral is an online game: players connect and share the same world. Magnetism, actions, and reactions do not happen only between the player and the NPCs: they also pass through the real people who are on the same plane. The shared world is the design of the game, not an optional extra.
+1brau is an online game: players connect and share the same world. Magnetism, actions, and reactions do not happen only between the player and the NPCs: they also pass through the real people who are on the same plane. The shared world is the design of the game, not an optional extra.
 
 ---
 
 ## Pillars and vision
 
-I conceived 1 Umbral as a tool for spiritual education for the world. The aim is to show, in practice, the law of cause and effect: every action has a consequence, and those consequences follow the spirit across existences.
+I conceived 1brau as a tool for spiritual education for the world. The aim is to show, in practice, the law of cause and effect: every action has a consequence, and those consequences follow the spirit across existences.
 
 The setting of the physical plane is real São Paulo — Avenida Paulista, Liberdade, hillside climbs, roads — in a realistic open world, with the kind of freedom of the large games in the genre, and with another purpose: the player tests character in recognizable situations and sees the moral and spiritual result of that.
 
@@ -125,7 +125,7 @@ The architecture, the prototype, the response schema, and the way situations wri
 
 ## Community production
 
-1 Umbral is built with volunteers: programmers (Unreal Engine 5 / C++), modellers, texture artists, and also people who do not program. Those who do not program write dialogues, situations, and emotional reactions, in the [template in `docs/ideias/`](docs/ideias/MODELO.md). That material feeds NPC behaviour. There will be Discord and gatherings; the audience also tests the first versions.
+1brau is built with volunteers: programmers (Unreal Engine 5 / C++), modellers, texture artists, and also people who do not program. Those who do not program write dialogues, situations, and emotional reactions, in the [template in `docs/ideias/`](docs/ideias/MODELO.md). That material feeds NPC behaviour. There will be Discord and gatherings; the audience also tests the first versions.
 
 The first platform is Windows. The planned foundation: Unreal Engine 5, Blender, OpenStreetMap / Cesium, MetaHuman, Epic Online Services, NPC AI, Git with Git LFS. Epic assets (Fab, Megascans, MetaHuman) do not enter the public repository. The code license is MIT.
 
@@ -150,4 +150,4 @@ These questions are left open on purpose. We do not fill in what I have not yet 
 
 ---
 
-*1 Umbral — Briefing · Saulo Ramos Calderon · v1.0 · 6 December 2026*
+*1brau — Briefing · Saulo Ramos Calderon · v1.0 · 6 December 2026*

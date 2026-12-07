@@ -1,13 +1,13 @@
 🇧🇷 [Português](README.md) | 🇺🇸 English
 
-# 1 Umbral
+# 1brau
 
 > [!IMPORTANT]
 > **Current priority: Stage 1 — map the entire city of São Paulo.** The project's total focus right now is only the [mapping](docs/mapeamento/PLAN.en.md). Mapping pull requests are welcome. Contributions for other features (gameplay, characters, NPC AI, syncing with the real city, voting, the Paulista level) wait until mapping is complete.
 >
 > Right now we are only mapping São Paulo, with the tools already in use: GeoSampa, Google Open Buildings, OpenStreetMap, the Python scripts in [`Tools/city`](Tools/city/) and Cesium in Unreal Engine 5.8, among others. We are looking for new tools and ideas for the mapping: if you have a suggestion, please open an [issue](https://github.com/saulocalderon/Umbral/issues/new) or a [discussion](https://github.com/saulocalderon/Umbral/discussions).
 
-> **[1 Umbral Briefing](BRIEFING.en.md)** — the game’s core ideas and the **fundamental (immutable) rules** on which it is entirely built.
+> **[1brau Briefing](BRIEFING.en.md)** — the game’s core ideas and the **fundamental (immutable) rules** on which it is entirely built.
 >
 > **[Developer guide](docs/DEVELOPER-GUIDE.md)** — what to install, how to take part, rules, and careful notes. Read this guide before you clone the project to program.
 >
@@ -15,9 +15,9 @@
 >
 > **[Roadmap](ROADMAP.en.md)** — the project stages. Current stage: **mapping the whole city of São Paulo** ([mapping plan](docs/mapeamento/PLAN.en.md)).
 
-1 Umbral is a free, open-source, non-profit open-world game, conceived as a tool for spiritual education. In it, the player lives successive incarnations and experiences, in practice, the law of cause and effect: every choice — honest or dishonest, patient or aggressive — has consequences that do not end with death. Those consequences follow the spirit into the Umbral (a dense lower astral plane), the spiritual region toward which those who lived at a low vibration are drawn; they shape how long one remains there and the conditions of the next reincarnation. Inner progress is stored in the *paracérebro* (para-brain), the system that keeps the virtues you have earned from one life to the next, even when material conditions change completely. The setting is real São Paulo, with a focus on Avenida Paulista and the Liberdade neighbourhood.
+1brau is a free, open-source, non-profit open-world game, conceived as a tool for spiritual education. In it, the player lives successive incarnations and experiences, in practice, the law of cause and effect: every choice — honest or dishonest, patient or aggressive — has consequences that do not end with death. Those consequences follow the spirit into the Umbral (a dense lower astral plane), the spiritual region toward which those who lived at a low vibration are drawn; they shape how long one remains there and the conditions of the next reincarnation. Inner progress is stored in the *paracérebro* (para-brain), the system that keeps the virtues you have earned from one life to the next, even when material conditions change completely. The setting is real São Paulo, with a focus on Avenida Paulista and the Liberdade neighbourhood.
 
-1 Umbral is an online game: players connect and share the same world.
+1brau is an online game: players connect and share the same world.
 
 The game does not aim to convert anyone or to impose a religion. It offers an experience in which the player personally observes and feels the results of their choices.
 
@@ -25,9 +25,9 @@ The project accepts contributions in **Portuguese or English**.
 
 ## Who created it
 
-**Saulo Ramos Calderon** is the author of 1 Umbral and the creator of the YouTube channel [Espiritualidade com Simplicidade e Pé no Chão](https://www.youtube.com/@saulocalderon) (“Spirituality with Simplicity and Feet on the Ground”, @saulocalderon), with about 325 thousand subscribers (December 2026). He talks about spirituality in a simple, grounded way. He was born in Santos (São Paulo state) and lives in São Paulo. He had been thinking about this game for a long time; the idea took shape during a live stream on his channel.
+**Saulo Ramos Calderon** is the author of 1brau and the creator of the YouTube channel [Espiritualidade com Simplicidade e Pé no Chão](https://www.youtube.com/@saulocalderon) (“Spirituality with Simplicity and Feet on the Ground”, @saulocalderon), with about 325 thousand subscribers (December 2026). He talks about spirituality in a simple, grounded way. He was born in Santos (São Paulo state) and lives in São Paulo. He had been thinking about this game for a long time; the idea took shape during a live stream on his channel.
 
-The **[About 1 Umbral](docs/ABOUT.en.md)** page covers who he is (only what is public), the project’s goals, the game’s ideas, and a concrete plan for making the game genuinely well made.
+The **[About 1brau](docs/ABOUT.en.md)** page covers who he is (only what is public), the project’s goals, the game’s ideas, and a concrete plan for making the game genuinely well made.
 
 ## Main mechanics
 
@@ -66,9 +66,9 @@ The [concept document index](docs/README.md) describes the vision, mechanics, an
 
 ## Documentation
 
-- **[1 Umbral Briefing](BRIEFING.en.md)** — core ideas and fundamental rules that cannot be removed
+- **[1brau Briefing](BRIEFING.en.md)** — core ideas and fundamental rules that cannot be removed
 - **[Developer guide](docs/DEVELOPER-GUIDE.md)** — setup, how to take part, rules, and careful notes
-- **[About 1 Umbral](docs/ABOUT.en.md)** — the creator, the goals, the ideas, and how to make the game well
+- **[About 1brau](docs/ABOUT.en.md)** — the creator, the goals, the ideas, and how to make the game well
 - **[Roadmap](ROADMAP.en.md)** — project stages: 1) map the city, 2) appearance and proportion patterns, 3) weighted random birth
 - [São Paulo mapping plan](docs/mapeamento/PLAN.en.md) — sources, licences, pipeline, and how to help
 - [Karma system](docs/design/karma-system.en.md) — ordinary karma, birth, frequency, and the eight planes
@@ -79,7 +79,7 @@ Portuguese originals: [README](README.md), [Briefing](BRIEFING.md), [Roadmap](RO
 
 ## How to contribute
 
-1 Umbral is a community project. We need:
+1brau is a community project. We need:
 
 - **programmers** (Unreal Engine 5 / C++)
 - **3D modellers** and **texture artists**

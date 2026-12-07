@@ -1,10 +1,10 @@
 🇧🇷 Português | 🇺🇸 [English](DEVELOPER-GUIDE.md)
 
-# Guia do desenvolvedor — 1 Umbral
+# Guia do desenvolvedor — 1brau
 
 Tudo o que você precisa para entrar no projeto, instalar as ferramentas, contribuir e não quebrar as regras que sustentam o jogo.
 
-O 1 Umbral é um jogo de mundo aberto, gratuito, de código aberto e sem fins lucrativos, concebido como ferramenta de educação espiritual. A plataforma principal de desenvolvimento e de build é o **Windows**. Contribuições de documentação, arte no Blender e ideias são bem-vindas em qualquer idioma e também a partir de macOS ou Linux.
+O 1brau é um jogo de mundo aberto, gratuito, de código aberto e sem fins lucrativos, concebido como ferramenta de educação espiritual. A plataforma principal de desenvolvimento e de build é o **Windows**. Contribuições de documentação, arte no Blender e ideias são bem-vindas em qualquer idioma e também a partir de macOS ou Linux.
 
 Aceitamos contribuições em **português ou inglês**.
 
@@ -26,7 +26,7 @@ Aceitamos contribuições em **português ou inglês**.
 
 ## 1. Visão rápida e regras imutáveis
 
-Leia primeiro o **[Briefing do 1 Umbral](../BRIEFING.md)**. Ele reúne as ideias máximas do jogo e as **12 regras fundamentais (imutáveis)** em que o 1 Umbral inteiro é moldado.
+Leia primeiro o **[Briefing do 1brau](../BRIEFING.md)**. Ele reúne as ideias máximas do jogo e as **12 regras fundamentais (imutáveis)** em que o 1brau inteiro é moldado.
 
 Qualquer contribuição — código, Blueprint, arte, áudio, situação ou diálogo — **precisa respeitar essas regras**. Elas podem ser aprofundadas e calibradas, mas o princípio de cada uma permanece. Em resumo:
 
@@ -146,7 +146,7 @@ Documentação: [Install Unreal Engine](https://dev.epicgames.com/documentation/
 
 ### 3.3 Visual Studio (C++)
 
-O 1 Umbral será um projeto **C++ e Blueprint**. Quem só escreve situações ou modela no Blender não precisa do Visual Studio. Quem abre o `.uproject` para programar ou gerar arquivos de projeto, precisa.
+O 1brau será um projeto **C++ e Blueprint**. Quem só escreve situações ou modela no Blender não precisa do Visual Studio. Quem abre o `.uproject` para programar ou gerar arquivos de projeto, precisa.
 
 Fonte oficial, consultada em 6 de dezembro de 2026: [Setting Up Visual Studio for Unreal Engine](https://dev.epicgames.com/documentation/en-us/unreal-engine/setting-up-visual-studio-development-environment-for-cplusplus-projects-in-unreal-engine).
 
@@ -160,7 +160,7 @@ A edição Community é gratuita e suficiente.
 | 5.7 | VS 2022 é o padrão; VS 2026 aparece como experimental |
 | 5.8 ou 5.9 | A documentação atual pede **Visual Studio 2026** para o desenvolvimento geral (VS 2022 17.14+ ainda aparece na tabela da 5.8, com ressalvas). Confirme na página oficial na hora de fixar a versão |
 
-O projeto está fixado no **UE 5.8**. A Epic indica Visual Studio 2026 para o desenvolvimento geral na 5.8, mas o **Visual Studio 2022 Community 17.14** (toolchain MSVC 14.44, workloads *Game development with C++* e *Desktop development with C++*) compilou o projeto 1 Umbral com sucesso no UE 5.8.4, e é o que a máquina principal do projeto usa. Quem preferir o VS 2026 deve seguir a página oficial da Epic. Não misture toolchains no mesmo branch.
+O projeto está fixado no **UE 5.8**. A Epic indica Visual Studio 2026 para o desenvolvimento geral na 5.8, mas o **Visual Studio 2022 Community 17.14** (toolchain MSVC 14.44, workloads *Game development with C++* e *Desktop development with C++*) compilou o projeto 1brau com sucesso no UE 5.8.4, e é o que a máquina principal do projeto usa. Quem preferir o VS 2026 deve seguir a página oficial da Epic. Não misture toolchains no mesmo branch.
 
 **Workloads** a marcar no instalador (aba *Workloads*), alinhados ao que a Epic pede:
 
@@ -333,7 +333,7 @@ Não invente os tipos 2 e 3 de karma, nomes extras para as dimensões inferiores
 
 - Código C++ e Blueprints: pelo menos uma revisão de quem conhece o trecho, quando houver time para isso.
 - Arte e áudio: conferir licença e pasta correta **antes** do merge.
-- Situações e diálogos: tom do 1 Umbral, causa e efeito, e o cuidado ético das cenas escuras (educar, não glorificar).
+- Situações e diálogos: tom do 1brau, causa e efeito, e o cuidado ético das cenas escuras (educar, não glorificar).
 - Quando houver CI (compilação automática, lint, checagem de LFS), o PR precisa passar nos checks.
 
 ---
@@ -341,8 +341,8 @@ Não invente os tipos 2 e 3 de karma, nomes extras para as dimensões inferiores
 ## 6. Regras
 
 1. **Respeite as regras imutáveis do [Briefing](../BRIEFING.md).** Uma contribuição que as enfraqueça não entra, por mais elegante que o código seja.
-2. **Código de conduta (resumo).** Trate as pessoas com respeito. Não há espaço para ódio, assédio, discriminação ou ataque pessoal. O 1 Umbral não é palco para proselitismo nem para impor religião — nem no jogo, nem no repositório, nem no futuro Discord. Discordância de design se discute no mérito, com calma.
-3. **Marca do projeto.** A licença MIT vale para o código e para os documentos associados, nos termos do arquivo [LICENSE](../LICENSE). Isso **não** autoriza uso comercial da marca, do nome e da identidade do projeto oficial *1 Umbral* como se fossem seus: não apresente um *fork* como “o” 1 Umbral, não venda o nome, não use a comunicação do canal ou do jogo para parecer o projeto oficial. A autoria da obra é de Saulo Ramos Calderon.
+2. **Código de conduta (resumo).** Trate as pessoas com respeito. Não há espaço para ódio, assédio, discriminação ou ataque pessoal. O 1brau não é palco para proselitismo nem para impor religião — nem no jogo, nem no repositório, nem no futuro Discord. Discordância de design se discute no mérito, com calma.
+3. **Marca do projeto.** A licença MIT vale para o código e para os documentos associados, nos termos do arquivo [LICENSE](../LICENSE). Isso **não** autoriza uso comercial da marca, do nome e da identidade do projeto oficial *1brau* como se fossem seus: não apresente um *fork* como “o” 1brau, não venda o nome, não use a comunicação do canal ou do jogo para parecer o projeto oficial. A autoria da obra é de Saulo Ramos Calderon.
 4. **Licença das contribuições.** Ao contribuir, você concorda em licenciar sua contribuição sob a [MIT](../LICENSE) do repositório.
 5. **Crédito.** Quem contribui mantém o crédito. Nomes entram nos créditos do jogo e na história do Git. Não apague autoria alheia. Não faça commit em nome de outra pessoa.
 
@@ -392,7 +392,7 @@ Não commite `Binaries/`, `Intermediate/`, `Saved/`, `DerivedDataCache/`, `Build
 
 Todos usam a mesma versão do UE, a que o `.uproject` declarar. Não “atualize o motor no seu PC” e commite o projeto numa versão nova sem acordo.
 
-### 7.7 Temas sensíveis e conteúdo do 1 Umbral
+### 7.7 Temas sensíveis e conteúdo do 1brau
 
 O jogo trata de crime, morte, o Umbral (plano astral inferior denso), falanges e tarefas pesadas. Isso existe para **educar** sobre causa e efeito, não para **glorificar** o mal, a violência ou a humilhação.
 
@@ -529,4 +529,4 @@ Não. O autor ainda não os detalhou. O Briefing pede que isso não seja inventa
 
 Dúvida que este guia não cubra: abra uma issue. Se a dúvida for de regra do jogo, o documento que manda é o [Briefing](../BRIEFING.md).
 
-*1 Umbral — Guia do desenvolvedor · Comunidade do projeto · 6 de dezembro de 2026*
+*1brau — Guia do desenvolvedor · Comunidade do projeto · 6 de dezembro de 2026*

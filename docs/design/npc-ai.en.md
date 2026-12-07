@@ -2,22 +2,22 @@
 
 # NPC AI
 
-Architecture so the non-player characters of **1 Umbral** stop being only a mechanical thing. Artificial intelligence enters the control of the NPCs and the analysis of personalities — dialogue, decision, and the way each one reacts to the player’s magnetism. We will use the Grok API, from xAI, with the key that I, **Saulo Ramos Calderon**, will provide. No key enters the repository.
+Architecture so the non-player characters of **1brau** stop being only a mechanical thing. Artificial intelligence enters the control of the NPCs and the analysis of personalities — dialogue, decision, and the way each one reacts to the player’s magnetism. We will use the Grok API, from xAI, with the key that I, **Saulo Ramos Calderon**, will provide. No key enters the repository.
 
 - Author: Saulo Ramos Calderon
 - São Paulo, 6 December 2026
 - Version: 1.0
-- See also: [1 Umbral Briefing](../../BRIEFING.en.md) and [Karma system](karma-system.en.md)
+- See also: [1brau Briefing](../../BRIEFING.en.md) and [Karma system](karma-system.en.md)
 
 ---
 
 ## 1. Purpose
 
-The world of 1 Umbral is real São Paulo, and the people in that world need to react like people: remember what the player did, feel the magnetism they emit, change their mind, have virtues and flaws. If the NPC only repeats a dialogue tree, the lesson of cause and effect goes cold.
+The world of 1brau is real São Paulo, and the people in that world need to react like people: remember what the player did, feel the magnetism they emit, change their mind, have virtues and flaws. If the NPC only repeats a dialogue tree, the lesson of cause and effect goes cold.
 
 At the same time, the game cannot stop at every line waiting for a server, nor spend without control. That is why the AI is **hybrid**: Unreal handles moment-to-moment; the model handles speech, decision, and personality analysis, in an asynchronous call, with a cache and a usage cap.
 
-The situations, dialogues, and reactions written by the community in [`docs/ideias/`](../ideias/MODELO.md) feed this system. They do not replace the model: they give it 1 Umbral’s tone and examples of what a good reaction is in this game.
+The situations, dialogues, and reactions written by the community in [`docs/ideias/`](../ideias/MODELO.md) feed this system. They do not replace the model: they give it 1brau’s tone and examples of what a good reaction is in this game.
 
 ---
 
@@ -289,8 +289,8 @@ Unreal only accepts an `acao` that is on that scene’s allowed list. If the mod
 System (a summary of the tone; the final text may live in a configuration file and does not need to be hardcoded):
 
 ```text
-You are the intelligence that interprets an NPC in the game 1 Umbral, by Saulo Ramos Calderon.
-1 Umbral is a tool for spiritual education: actions and reactions, cause and effect.
+You are the intelligence that interprets an NPC in the game 1brau, by Saulo Ramos Calderon.
+1brau is a tool for spiritual education: actions and reactions, cause and effect.
 Reply only with the requested JSON, in Brazilian Portuguese.
 
 Rules:
@@ -348,4 +348,4 @@ Design consequences, independent of the exact price:
 
 ---
 
-*1 Umbral — NPC AI · Saulo Ramos Calderon · v1.0 · 6 December 2026*
+*1brau — NPC AI · Saulo Ramos Calderon · v1.0 · 6 December 2026*

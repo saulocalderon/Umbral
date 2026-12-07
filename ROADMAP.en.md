@@ -1,13 +1,13 @@
 🇧🇷 [Português](ROADMAP.md) | 🇺🇸 English
 
-# 1 Umbral roadmap
+# 1brau roadmap
 
 > [!IMPORTANT]
 > **Current priority: Stage 1 — map the entire city of São Paulo.** The project's total focus right now is only the [mapping](docs/mapeamento/PLAN.en.md). Mapping pull requests are welcome. Contributions for other features (gameplay, characters, NPC AI, syncing with the real city, voting, the Paulista level) wait until mapping is complete.
 >
 > Right now we are only mapping São Paulo, with the tools already in use: GeoSampa, Google Open Buildings, OpenStreetMap, the Python scripts in [`Tools/city`](Tools/city/) and Cesium in Unreal Engine 5.8, among others. We are looking for new tools and ideas for the mapping: if you have a suggestion, please open an [issue](https://github.com/saulocalderon/Umbral/issues/new) or a [discussion](https://github.com/saulocalderon/Umbral/discussions).
 
-1 Umbral will be built in stages (*etapas*). Each stage starts only once the previous one has been studied well. The fundamental rules in the [Briefing](BRIEFING.en.md) apply to all of them.
+1brau will be built in stages (*etapas*). Each stage starts only once the previous one has been studied well. The fundamental rules in the [Briefing](BRIEFING.en.md) apply to all of them.
 
 ## Stage 1 — Map the city (current stage, full focus)
 
@@ -43,4 +43,4 @@ The idea is for some parts of the game to follow the real São Paulo, using open
 - **Movement:** SPTrans real-time buses (Olho Vivo API) and metro and CPTM schedules (GTFS), so in-game traffic and transport follow the city.
 - **Weather and time:** rain, temperature, day and night matching São Paulo at that moment.
 - **Safety:** crime statistics by area from the State Public Security Department (SSP-SP) to set the risk of attack in each place.
-- **In-game politics:** players vote, inside the game, for **1 Umbral's own** city councillors (*vereadores*) and mayor. Their decisions change the city (health, police, taxes) and carry karmic consequences. **Real-world parties and candidates stay out**, so the community stays non-partisan and the game does not turn into a political fight.
+- **In-game politics:** players vote, inside the game, for **1brau's own** city councillors (*vereadores*) and mayor. Their decisions change the city (health, police, taxes) and carry karmic consequences. **Real-world parties and candidates stay out**, so the community stays non-partisan and the game does not turn into a political fight.

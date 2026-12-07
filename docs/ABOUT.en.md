@@ -1,6 +1,6 @@
 🇧🇷 [Português](SOBRE.md) | 🇺🇸 English
 
-# About 1 Umbral
+# About 1brau
 
 Who created the game, what it is for, which ideas must not be lost, and how the community can make it genuinely well made.
 
@@ -8,7 +8,7 @@ Who created the game, what it is for, which ideas must not be lost, and how the 
 
 ## Who created it
 
-**Saulo Ramos Calderon** is the author of 1 Umbral and the creator of the YouTube channel [Espiritualidade com Simplicidade e Pé no Chão](https://www.youtube.com/@saulocalderon) (“Spirituality with Simplicity and Feet on the Ground”, @saulocalderon). As of December 2026, the channel has about **325 thousand subscribers**. There, Saulo talks about spirituality in a simple, grounded way.
+**Saulo Ramos Calderon** is the author of 1brau and the creator of the YouTube channel [Espiritualidade com Simplicidade e Pé no Chão](https://www.youtube.com/@saulocalderon) (“Spirituality with Simplicity and Feet on the Ground”, @saulocalderon). As of December 2026, the channel has about **325 thousand subscribers**. There, Saulo talks about spirituality in a simple, grounded way.
 
 He was born in Santos (São Paulo state) and lives in São Paulo.
 
@@ -20,7 +20,7 @@ Channel: [https://www.youtube.com/@saulocalderon](https://www.youtube.com/@saulo
 
 ## Goals
 
-1 Umbral was conceived as a **tool for spiritual education for the world**, not as a product to sell:
+1brau was conceived as a **tool for spiritual education for the world**, not as a product to sell:
 
 - Be **100% free**, **open source**, and **non-profit**.
 - Show, in practice, the **law of cause and effect**: every choice has a consequence that does not end with death.
@@ -50,7 +50,7 @@ There are **three types of karma**. So far only the first is described: **ordina
 
 ---
 
-## How to make 1 Umbral genuinely well made
+## How to make 1brau genuinely well made
 
 A game with this reach only turns out well if quality is a habit, not a polish pass at the end. The plan below is the intelligent way to build: a small, complete slice, a high standard, and growth in phases.
 
@@ -116,4 +116,4 @@ None of the phases above authorizes breaking an immutable rule in order to “go
 
 Want to build this with us? Start with the [developer guide](DEVELOPER-GUIDE.md) and the [Briefing](../BRIEFING.en.md).
 
-*1 Umbral — About the project · Saulo Ramos Calderon and community · 6 December 2026*
+*1brau — About the project · Saulo Ramos Calderon and community · 6 December 2026*

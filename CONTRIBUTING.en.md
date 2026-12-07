@@ -7,7 +7,7 @@
 >
 > Right now we are only mapping São Paulo, with the tools already in use: GeoSampa, Google Open Buildings, OpenStreetMap, the Python scripts in [`Tools/city`](Tools/city/) and Cesium in Unreal Engine 5.8, among others. We are looking for new tools and ideas for the mapping: if you have a suggestion, please open an [issue](https://github.com/saulocalderon/Umbral/issues/new) or a [discussion](https://github.com/saulocalderon/Umbral/discussions).
 
-Thank you for wanting to help build 1 Umbral. This is a free, non-profit community project. We accept contributions in **Portuguese or English**.
+Thank you for wanting to help build 1brau. This is a free, non-profit community project. We accept contributions in **Portuguese or English**.
 
 The full guide — what to install, hardware, roles, pull-request flow, rules, and critical careful notes — is the **[Developer guide](docs/DEVELOPER-GUIDE.md)**. Read it before a large piece of work. This file is only the shortcut.
 
@@ -33,7 +33,7 @@ More detail, including naming and a FAQ, is in the [developer guide](docs/DEVELO
 
 ## License
 
-By contributing, you agree to license your contribution under the project’s [MIT license](LICENSE). Contributors keep their credit. The official 1 Umbral name and brand are not for someone else’s commercial use; see the rules in the guide.
+By contributing, you agree to license your contribution under the project’s [MIT license](LICENSE). Contributors keep their credit. The official 1brau name and brand are not for someone else’s commercial use; see the rules in the guide.
 
 ## Contact
 

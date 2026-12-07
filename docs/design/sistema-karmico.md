@@ -2,12 +2,12 @@
 
 # Sistema kármico
 
-Documento de design do sistema kármico do **1 Umbral**. Reúne, em forma de especificação, o que eu, **Saulo Ramos Calderon**, expliquei sobre o karma, o nascimento, a personalidade, a frequência e os planos — e propõe variáveis e números iniciais para começarmos a implementar. Onde houver fórmula ou faixa numérica, está marcado como **proposta inicial, a calibrar**. O que eu ainda não defini não foi inventado.
+Documento de design do sistema kármico do **1brau**. Reúne, em forma de especificação, o que eu, **Saulo Ramos Calderon**, expliquei sobre o karma, o nascimento, a personalidade, a frequência e os planos — e propõe variáveis e números iniciais para começarmos a implementar. Onde houver fórmula ou faixa numérica, está marcado como **proposta inicial, a calibrar**. O que eu ainda não defini não foi inventado.
 
 - Autor: Saulo Ramos Calderon
 - São Paulo, 6 de dezembro de 2026
 - Versão: 1.0 (início do estudo)
-- Ver também: [Briefing do 1 Umbral](../../BRIEFING.md) (regras fundamentais) e [IA dos NPCs](ia-dos-npcs.md)
+- Ver também: [Briefing do 1brau](../../BRIEFING.md) (regras fundamentais) e [IA dos NPCs](ia-dos-npcs.md)
 
 ---
 
@@ -328,4 +328,4 @@ Para a fatia inicial (Liberdade, trecho da Paulista, uma vida, passagem pelo Umb
 
 ---
 
-*1 Umbral — Sistema kármico · Saulo Ramos Calderon · v1.0 · 6 de dezembro de 2026*
+*1brau — Sistema kármico · Saulo Ramos Calderon · v1.0 · 6 de dezembro de 2026*

@@ -2,12 +2,12 @@
 
 # Karma system
 
-Design document for the karmic system of **1 Umbral**. It gathers, in the form of a specification, what I, **Saulo Ramos Calderon**, explained about karma, birth, personality, frequency, and the planes — and proposes initial variables and numbers so we can start to implement. Where there is a formula or a numeric range, it is marked as an **initial proposal, to be calibrated**. What I have not yet defined has not been invented.
+Design document for the karmic system of **1brau**. It gathers, in the form of a specification, what I, **Saulo Ramos Calderon**, explained about karma, birth, personality, frequency, and the planes — and proposes initial variables and numbers so we can start to implement. Where there is a formula or a numeric range, it is marked as an **initial proposal, to be calibrated**. What I have not yet defined has not been invented.
 
 - Author: Saulo Ramos Calderon
 - São Paulo, 6 December 2026
 - Version: 1.0 (start of the study)
-- See also: [1 Umbral Briefing](../../BRIEFING.en.md) (fundamental rules) and [NPC AI](npc-ai.en.md)
+- See also: [1brau Briefing](../../BRIEFING.en.md) (fundamental rules) and [NPC AI](npc-ai.en.md)
 
 ---
 
@@ -329,4 +329,4 @@ For the initial slice (Liberdade, a stretch of Paulista, one life, passage throu
 
 ---
 
-*1 Umbral — Karma system · Saulo Ramos Calderon · v1.0 · 6 December 2026*
+*1brau — Karma system · Saulo Ramos Calderon · v1.0 · 6 December 2026*
