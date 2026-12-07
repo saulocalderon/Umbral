@@ -34,3 +34,7 @@ Mais detalhe, inclusive nomenclatura e FAQ, no [guia do desenvolvedor](docs/GUIA
 ## Licença
 
 Ao contribuir, você concorda em licenciar sua contribuição sob a [licença MIT](LICENSE) do projeto. Quem contribui mantém o crédito. A marca e o nome oficiais do Umbral não são de uso comercial alheio; veja as regras no guia.
+
+## Contato
+
+Para falar com o autor e proprietário do projeto, o canal oficial é o e-mail **[saulocalderon@gmail.com](mailto:saulocalderon@gmail.com)**. Sugestões de ferramentas e ideias também podem ir para as Issues ou Discussões.

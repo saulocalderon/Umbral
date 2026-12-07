@@ -103,3 +103,7 @@ This project is under the [MIT](LICENSE) license. Copyright (c) 2026 Saulo Ramos
 **Saulo Ramos Calderon**
 
 YouTube channel [Espiritualidade com Simplicidade e Pé no Chão](https://www.youtube.com/@saulocalderon) (@saulocalderon)
+
+## Contact
+
+Official channel to reach the project author and owner: **[saulocalderon@gmail.com](mailto:saulocalderon@gmail.com)**

@@ -34,3 +34,7 @@ More detail, including naming and a FAQ, is in the [developer guide](docs/DEVELO
 ## License
 
 By contributing, you agree to license your contribution under the project’s [MIT license](LICENSE). Contributors keep their credit. The official Umbral name and brand are not for someone else’s commercial use; see the rules in the guide.
+
+## Contact
+
+To reach the project author and owner, the official channel is email **[saulocalderon@gmail.com](mailto:saulocalderon@gmail.com)**. Tool suggestions and ideas can also go to Issues or Discussions.
