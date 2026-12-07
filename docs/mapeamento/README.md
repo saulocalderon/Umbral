@@ -2,6 +2,9 @@
 
 # Mapeamento de São Paulo (Etapa 1)
 
+<p align="center"><img src="../marketing/img/arte-09-rua-a-noite.jpg" alt="Arte conceitual do 1brau: cena noturna numa rua molhada de São Paulo." width="100%"></p>
+
+
 A primeira etapa do 1brau é mapear a cidade inteira, do jeito que ela é. Esta pasta reúne o estudo:
 
 - **[PLANO.md](PLANO.md)** — o plano de mapeamento da cidade toda: fontes, licenças, o que pode entrar no jogo e o que é só referência, pipeline, cobertura por subprefeitura e como ajudar. ([English](PLAN.en.md))

@@ -18,6 +18,10 @@ Documentos relacionados:
 
 ---
 
+<p align="center"><img src="docs/marketing/img/arte-03-poster-dois-destinos.jpg" alt="Cartaz do 1brau: dois personagens diante da Avenida Paulista. Você não escolhe onde nasce. Mas escolhe quem se torna." width="80%"></p>
+
+---
+
 ## Regras fundamentais (imutáveis)
 
 O 1brau inteiro é moldado em cima destas regras. Elas não podem ser removidas. Podem ser aprofundadas, calibradas e detalhadas, mas o princípio de cada uma permanece.

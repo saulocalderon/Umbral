@@ -11,6 +11,10 @@ Architecture so the non-player characters of **1brau** stop being only a mechani
 
 ---
 
+<p align="center"><img src="../marketing/img/arte-10-saida-do-predio.jpg" alt="1brau concept art: people on a sidewalk on Avenida Paulista at dusk." width="100%"></p>
+
+---
+
 ## 1. Purpose
 
 The world of 1brau is real São Paulo, and the people in that world need to react like people: remember what the player did, feel the magnetism they emit, change their mind, have virtues and flaws. If the NPC only repeats a dialogue tree, the lesson of cause and effect goes cold.

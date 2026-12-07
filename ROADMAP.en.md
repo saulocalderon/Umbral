@@ -9,6 +9,8 @@
 
 1brau will be built in stages (*etapas*). Each stage starts only once the previous one has been studied well. The fundamental rules in the [Briefing](BRIEFING.en.md) apply to all of them.
 
+<p align="center"><img src="docs/marketing/img/arte-13-poster-portal-masp-paulista.jpg" alt="1brau poster: a traveller walks through a portal on Avenida Paulista, beside MASP." width="80%"></p>
+
 ## Stage 1 — Map the city (current stage, full focus)
 
 Before anything else, we study the whole of São Paulo as it really is: every building, house, street, alley (*viela*), square, the terrain and the landmarks, in every subprefeitura (borough), from the centre to the outskirts and the favelas.

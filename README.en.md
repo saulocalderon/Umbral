@@ -25,6 +25,17 @@ The game does not aim to convert anyone or to impose a religion. It offers an ex
 
 The project accepts contributions in **Portuguese or English**.
 
+<table>
+<tr>
+<td width="33%"><img src="docs/marketing/img/arte-08-olhar-sobre-a-cidade.jpg" alt="1brau concept art: a woman looks out over the avenue at dusk, between a community and the city centre." width="100%"></td>
+<td width="33%"><img src="docs/marketing/img/arte-04-menina-correndo-na-comunidade.jpg" alt="1brau concept art: a girl runs and smiles in a community square." width="100%"></td>
+<td width="33%"><img src="docs/marketing/img/arte-12-rua-da-comunidade-ao-anoitecer.jpg" alt="1brau concept art: a young man looks down a community street at dusk." width="100%"></td>
+</tr>
+</table>
+
+[Art gallery and marketing kit](docs/marketing/README.en.md)
+
+
 ## Who created it
 
 **Saulo Ramos Calderon** is the author of 1brau and the creator of the YouTube channel [Espiritualidade com Simplicidade e Pé no Chão](https://www.youtube.com/@saulocalderon) (“Spirituality with Simplicity and Feet on the Ground”, @saulocalderon), with about 325 thousand subscribers (December 2026). He talks about spirituality in a simple, grounded way. He was born in Santos (São Paulo state) and lives in São Paulo. He had been thinking about this game for a long time; the idea took shape during a live stream on his channel.
@@ -76,6 +87,7 @@ The [concept document index](docs/README.md) describes the vision, mechanics, an
 - [Karma system](docs/design/karma-system.en.md) — ordinary karma, birth, frequency, and the eight planes
 - [NPC AI](docs/design/npc-ai.en.md) — personality, magnetism, and the Grok (xAI) API
 - [Community situation template](docs/ideias/MODELO.md) — for proposing dialogues and emotional reactions (the template is in Portuguese; you may fill it in English)
+- [Art and marketing](docs/marketing/README.en.md) — concept art gallery and press kit
 
 Portuguese originals: [README](README.md), [Briefing](BRIEFING.md), [Roadmap](ROADMAP.md), [Mapeamento](docs/mapeamento/README.md), [Guia do desenvolvedor](docs/GUIA-DO-DESENVOLVEDOR.md), [Sobre](docs/SOBRE.md), [Sistema kármico](docs/design/sistema-karmico.md), [IA dos NPCs](docs/design/ia-dos-npcs.md).
 

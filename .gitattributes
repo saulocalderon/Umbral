@@ -25,8 +25,9 @@
 *.bmp filter=lfs diff=lfs merge=lfs -text
 *.hdr filter=lfs diff=lfs merge=lfs -text
 
-# README cover: keep as a normal git blob so GitHub can render it (do not use LFS)
-docs/img/capa-1brau.jpg filter= diff= merge= binary
+# Docs and marketing images: keep as normal git blobs so GitHub can render them (do not use LFS)
+docs/img/** filter= diff= merge= binary
+docs/marketing/img/** filter= diff= merge= binary
 
 # Audio
 *.wav filter=lfs diff=lfs merge=lfs -text

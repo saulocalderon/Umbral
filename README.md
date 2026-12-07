@@ -25,6 +25,17 @@ O jogo não pretende converter ninguém nem impor uma religião. Ele oferece uma
 
 O projeto aceita contribuições em **português ou inglês**.
 
+<table>
+<tr>
+<td width="33%"><img src="docs/marketing/img/arte-08-olhar-sobre-a-cidade.jpg" alt="Arte conceitual do 1brau: uma mulher observa a avenida ao entardecer, entre a comunidade e o centro." width="100%"></td>
+<td width="33%"><img src="docs/marketing/img/arte-04-menina-correndo-na-comunidade.jpg" alt="Arte conceitual do 1brau: uma menina corre e sorri numa praça de comunidade." width="100%"></td>
+<td width="33%"><img src="docs/marketing/img/arte-12-rua-da-comunidade-ao-anoitecer.jpg" alt="Arte conceitual do 1brau: um jovem observa a rua de uma comunidade ao anoitecer." width="100%"></td>
+</tr>
+</table>
+
+[Galeria de artes e material de marketing](docs/marketing/README.md)
+
+
 ## Quem criou
 
 **Saulo Ramos Calderon** é o autor do 1brau e criador do canal no YouTube [Espiritualidade com Simplicidade e Pé no Chão](https://www.youtube.com/@saulocalderon) (@saulocalderon), com cerca de 325 mil inscritos (dezembro de 2026). Ele fala de espiritualidade de um jeito simples e com o pé no chão. Nasceu em Santos (SP) e vive em São Paulo. Já pensava neste jogo há bastante tempo; a ideia ganhou corpo durante uma live no canal.
@@ -76,6 +87,7 @@ O [documento de conceito](docs/README.md) descreve a visão, as mecânicas e o e
 - [Sistema kármico](docs/design/sistema-karmico.md) — karma normal, nascimento, frequência e os oito planos
 - [IA dos NPCs](docs/design/ia-dos-npcs.md) — personalidade, magnetismo e API do Grok (xAI)
 - [Modelo de situações da comunidade](docs/ideias/MODELO.md) — para propor diálogos e reações emocionais
+- [Artes e marketing](docs/marketing/README.md) — galeria de artes conceituais e material de imprensa
 
 Em inglês: [README](README.en.md), [Briefing](BRIEFING.en.md), [Roadmap](ROADMAP.en.md), [Mapping plan](docs/mapeamento/PLAN.en.md), [Developer guide](docs/DEVELOPER-GUIDE.md), [About](docs/ABOUT.en.md), [Karma system](docs/design/karma-system.en.md), [NPC AI](docs/design/npc-ai.en.md).
 

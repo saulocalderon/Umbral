@@ -11,6 +11,10 @@ Documento de design do sistema kármico do **1brau**. Reúne, em forma de especi
 
 ---
 
+<p align="center"><img src="../marketing/img/arte-11-espirito-na-chuva.jpg" alt="Arte conceitual do 1brau: numa rua chuvosa à noite, um espírito de luz se aproxima de um homem sentado no chão." width="100%"></p>
+
+---
+
 ## 1. Conceitos e definições
 
 ### 1.1 Os três tipos de karma

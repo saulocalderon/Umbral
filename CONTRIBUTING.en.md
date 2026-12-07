@@ -2,6 +2,8 @@
 
 # Contributing
 
+<p align="center"><img src="docs/marketing/img/arte-02-poster-escolhas-e-renascimentos.jpg" alt="1brau poster: a young man between a community and the city, looking up. You don't choose where you're born. But you choose who you become." width="80%"></p>
+
 > [!IMPORTANT]
 > **Current priority: Stage 1 — map the entire city of São Paulo.** The project's total focus right now is only the [mapping](docs/mapeamento/PLAN.en.md). Mapping pull requests are welcome. Contributions for other features (gameplay, characters, NPC AI, syncing with the real city, voting, the Paulista level) wait until mapping is complete.
 >

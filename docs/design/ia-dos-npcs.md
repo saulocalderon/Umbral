@@ -11,6 +11,10 @@ Arquitetura para os personagens não-jogadores do **1brau** deixarem de ser só 
 
 ---
 
+<p align="center"><img src="../marketing/img/arte-10-saida-do-predio.jpg" alt="Arte conceitual do 1brau: pessoas numa calçada da Avenida Paulista ao entardecer." width="100%"></p>
+
+---
+
 ## 1. Propósito
 
 O mundo do 1brau é a São Paulo real, e as pessoas nesse mundo precisam reagir como gente: lembrar do que o jogador fez, sentir o magnetismo que ele emite, mudar de opinião, ter virtudes e falhas. Se o NPC só repetir uma árvore de falas, a lição de causa e efeito esfria.

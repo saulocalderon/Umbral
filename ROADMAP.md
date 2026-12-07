@@ -9,6 +9,8 @@
 
 O 1brau vai ser construído por etapas. Cada etapa só começa quando a anterior estiver bem estudada. As regras fundamentais do [Briefing](BRIEFING.md) valem para todas.
 
+<p align="center"><img src="docs/marketing/img/arte-13-poster-portal-masp-paulista.jpg" alt="Cartaz do 1brau: um viajante atravessa um portal na Avenida Paulista, junto ao MASP." width="80%"></p>
+
 ## Etapa 1 — Mapear a cidade (etapa atual, foco total)
 
 Antes de qualquer outra coisa, a gente estuda São Paulo inteira, do jeito que ela é: todos os prédios, casas, ruas, vielas, praças, relevo e marcos, em todas as subprefeituras, do centro às periferias e às favelas.

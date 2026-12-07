@@ -4,6 +4,8 @@
 
 Who created the game, what it is for, which ideas must not be lost, and how the community can make it genuinely well made.
 
+<p align="center"><img src="marketing/img/arte-01-poster-o-jogo-da-sua-jornada.jpg" alt="1brau poster: a young man on the avenue, a birth, and the spiritual plane. You don't choose where you're born. But you choose who you become." width="80%"></p>
+
 ---
 
 ## Who created it

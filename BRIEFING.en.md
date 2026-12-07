@@ -18,6 +18,10 @@ Related documents:
 
 ---
 
+<p align="center"><img src="docs/marketing/img/arte-03-poster-dois-destinos.jpg" alt="1brau poster: two characters facing Avenida Paulista. You don't choose where you're born. But you choose who you become." width="80%"></p>
+
+---
+
 ## Fundamental (immutable) rules
 
 The whole of 1brau is shaped on top of these rules. They cannot be removed. They may be deepened, calibrated, and detailed, but the principle of each one remains.

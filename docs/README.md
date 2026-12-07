@@ -30,4 +30,8 @@ Ele reúne a visão, o cenário, as mecânicas, o modelo de produção comunitá
 
 Enquanto o PDF não entra no repositório, o resumo público do conceito está no [README principal](../README.md). Propostas de situações, diálogos e reações emocionais podem ser enviadas com o [modelo em `docs/ideias/`](ideias/MODELO.md).
 
+## Artes e marketing
+
+- [Galeria de artes e material de marketing](marketing/README.md) ([English](marketing/README.en.md))
+
 English: [Briefing](../BRIEFING.en.md), [Roadmap](../ROADMAP.en.md), [Mapping plan](mapeamento/PLAN.en.md), [Developer guide](DEVELOPER-GUIDE.md), [About](ABOUT.en.md), [Karma system](design/karma-system.en.md), [NPC AI](design/npc-ai.en.md).

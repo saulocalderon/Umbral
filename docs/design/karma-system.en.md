@@ -11,6 +11,10 @@ Design document for the karmic system of **1brau**. It gathers, in the form of a
 
 ---
 
+<p align="center"><img src="../marketing/img/arte-11-espirito-na-chuva.jpg" alt="1brau concept art: on a rainy street at night, a spirit of light approaches a man sitting on the ground." width="100%"></p>
+
+---
+
 ## 1. Concepts and definitions
 
 ### 1.1 The three types of karma

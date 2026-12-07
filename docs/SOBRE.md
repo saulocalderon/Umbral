@@ -4,6 +4,8 @@
 
 Quem criou o jogo, para que ele existe, quais são as ideias que não podem se perder, e como a comunidade pode deixá-lo muito bem feito.
 
+<p align="center"><img src="marketing/img/arte-01-poster-o-jogo-da-sua-jornada.jpg" alt="Cartaz do 1brau: um jovem na avenida, o nascimento e o plano espiritual. Você não escolhe onde nasce. Mas escolhe quem se torna." width="80%"></p>
+
 ---
 
 ## Quem criou

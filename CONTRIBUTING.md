@@ -2,6 +2,8 @@
 
 # Como contribuir
 
+<p align="center"><img src="docs/marketing/img/arte-02-poster-escolhas-e-renascimentos.jpg" alt="Cartaz do 1brau: um jovem entre a comunidade e a cidade, olhando para o alto. Você não escolhe onde nasce. Mas escolhe quem se torna." width="80%"></p>
+
 > [!IMPORTANT]
 > **Prioridade atual: Etapa 1 — mapear a cidade de São Paulo inteira.** O foco total do projeto agora é só o [mapeamento](docs/mapeamento/PLANO.md). Pull requests de mapeamento são bem-vindos. Contribuições de outras features (jogabilidade, personagens, IA de NPCs, sincronização com a cidade real, votação, o nível da Paulista) esperam até o mapeamento terminar.
 >
