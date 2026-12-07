@@ -1,3 +1,5 @@
+<p align="center"><img src="docs/img/capa-1brau.jpg" alt="1brau — Você não escolhe onde nasce. Mas escolhe quem se torna." width="100%"></p>
+
 🇧🇷 Português | 🇺🇸 [English](README.en.md)
 
 # 1brau
