@@ -52,7 +52,73 @@ Script: [`Tools/city/camada_unificada.py`](../../Tools/city/camada_unificada.py)
 4. **Preenchimento procedural por favela** (`favelas-preenchimento-procedural.csv`): onde ainda faltam construções, o arquivo guarda quantas gerar e com quais parâmetros: 0,6 construção por domicílio, ocupação de 65% do terreno, pegada típica de 42 m², altura média da favela (padrão 7,5 m), vielas de 1 a 2 m.
 5. **Licença:** o resultado é CC BY-SA 4.0 (o CC BY do Google pode entrar numa obra CC BY-SA). O OSM (ODbL) **não** entra nesta camada.
 
-Estado: o script foi testado com dados sintéticos e o lado Google já foi gerado (193.350 edificações com confiança ≥ 0,70 dentro das favelas). A junção com os 2.817.745 prédios do GeoSampa e os números finais por subprefeitura serão publicados aqui depois da execução completa.
+**Resultado (7 de dezembro de 2026, rodado no ONEXPLAYER):** a camada unificada tem **2.968.552 edificações**, em 33 arquivos (um por subprefeitura, mais "fora do município"; 221 MB compactados, fora do Git):
+
+- **2.817.745** do GeoSampa (cidade inteira, baixado de novo pelo WFS no ONEXPLAYER: 400 MB);
+- **150.807** do Google Open Buildings v3 acrescentadas dentro das favelas. Das 193.350 do Google com confiança ≥ 0,70 dentro das favelas, **42.543 foram descartadas** por sobreposição com uma edificação do GeoSampa; outras 56.285 ficaram de fora por confiança abaixo de 0,70.
+
+Dentro dos polígonos de favela, a camada tem **205.868 construções**: 55.061 do GeoSampa e 150.807 do Google. **788 dos 1.713 polígonos** ainda precisam de preenchimento procedural, cerca de **38.841 construções** (no lado só-Google eram 994 polígonos e 44.112).
+
+| Subprefeitura | GeoSampa | Google acrescentado (favelas) | **Total na camada unificada** |
+|---|---:|---:|---:|
+| Penha | 157.489 | 3.649 | **161.138** |
+| Capela Do Socorro | 146.234 | 9.973 | **156.207** |
+| Itaquera | 137.597 | 4.419 | **142.016** |
+| Sao Mateus | 123.337 | 5.750 | **129.087** |
+| M Boi Mirim | 101.939 | 17.081 | **119.020** |
+| Pirituba-Jaragua | 111.358 | 6.793 | **118.151** |
+| Campo Limpo | 95.752 | 21.688 | **117.440** |
+| Butanta | 107.356 | 7.687 | **115.043** |
+| Sao Miguel | 109.205 | 3.529 | **112.734** |
+| Ipiranga | 98.307 | 7.928 | **106.235** |
+| Itaim Paulista | 102.124 | 3.097 | **105.221** |
+| Mooca | 103.927 | 359 | **104.286** |
+| Cidade Ademar | 87.136 | 15.240 | **102.376** |
+| Freguesia-Brasilandia | 88.774 | 8.562 | **97.336** |
+| Aricanduva-Formosa-Carrao | 96.205 | 341 | **96.546** |
+| Santana-Tucuruvi | 93.845 | 326 | **94.171** |
+| Vila Maria-Vila Guilherme | 81.893 | 3.092 | **84.985** |
+| Vila Prudente | 83.348 | 1.374 | **84.722** |
+| Jacana-Tremembe | 82.186 | 2.249 | **84.435** |
+| Santo Amaro | 82.723 | 1.200 | **83.923** |
+| Lapa | 80.474 | 626 | **81.100** |
+| Casa Verde-Cachoeirinha | 75.498 | 4.104 | **79.602** |
+| Sapopemba | 71.745 | 6.134 | **77.879** |
+| Ermelino Matarazzo | 73.426 | 1.842 | **75.268** |
+| Vila Mariana | 74.953 | 261 | **75.214** |
+| Pinheiros | 74.497 | 10 | **74.507** |
+| Guaianases | 69.997 | 2.010 | **72.007** |
+| Se | 55.444 | 197 | **55.641** |
+| Jabaquara | 47.826 | 3.743 | **51.569** |
+| Parelheiros | 38.241 | 2.938 | **41.179** |
+| Cidade Tiradentes | 33.725 | 2.105 | **35.830** |
+| Perus | 30.470 | 2.033 | **32.503** |
+| Fora Do Municipio | 714 | 467 | **1.181** |
+| **Total** | **2.817.745** | **150.807** | **2.968.552** |
+
+**Antes e depois nas favelas.** "Google ≥ 0,70 sozinho" é a camada do Google dentro das favelas antes de tirar o que se sobrepõe ao GeoSampa (a base de comparação anterior). "Ocupação" é a área das plantas dividida pela área do polígono da favela.
+
+| Favela | Domicílios | Só GeoSampa | Google ≥ 0,70 sozinho (antes) | Google acrescentado | **Depois da junção** | Ocupação só GeoSampa | Ocupação Google sozinho | **Ocupação depois** | A gerar (procedural) |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| PARAISÓPOLIS | 17.159 | 104 | 4.944 | 4.872 | **4.976** | 1,9 % | 43,8 % | **44,1 %** | 3.716 |
+| HELIÓPOLIS | 15.843 | 594 | 5.523 | 5.032 | **5.626** | 6,6 % | 55,6 % | **57,1 %** | 1.179 |
+| SINHÁ | 3.500 | 874 | 1.487 | 833 | **1.707** | 33,0 % | 47,6 % | **56,3 %** | 343 |
+| JARDIM JAQUELINE | 3.392 | 1 | 1.124 | 1.123 | **1.124** | 0,0 % | 48,7 % | **48,7 %** | 522 |
+| JARDIM COLOMBO | 3.244 | 25 | 886 | 862 | **887** | 2,2 % | 39,9 % | **40,8 %** | 835 |
+| JARDIM NORONHA I, II E III | 3.237 | 425 | 963 | 679 | **1.104** | 18,8 % | 42,2 % | **46,5 %** | 575 |
+| PARQUE NOVO GRAJAÚ / JOÃO CABANAS | 2.500 | 14 | 427 | 419 | **433** | 0,4 % | 8,2 % | **8,5 %** | 1.067 |
+| CAIXA D'AGUA | 2.500 | 159 | 947 | 841 | **1.000** | 10,7 % | 54,0 % | **56,8 %** | 159 |
+| SAPÉ | 2.429 | 9 | 473 | 471 | **480** | 0,6 % | 36,5 % | **37,0 %** | 555 |
+| JARDIM FIM DE SEMANA | 2.318 | 6 | 1.203 | 1.194 | **1.200** | 0,7 % | 45,0 % | **45,2 %** | 191 |
+| PARANAPANEMA IV | 2.000 | 529 | 601 | 200 | **729** | 47,9 % | 47,5 % | **62,1 %** | 59 |
+| SÃO REMO | 2.000 | 7 | 713 | 707 | **714** | 1,0 % | 45,4 % | **45,8 %** | 378 |
+| **Todas as favelas (1.697 nomes, 1.713 polígonos)** | **397.408** | **55.061** | **193.350** | **150.807** | **205.868** | **14,3 %** | **44,2 %** | **47,3 %** | **38.841** |
+
+Leitura: a junção leva a ocupação média das favelas de **14,3 %** (só GeoSampa) para **47,3 %**. Em **Heliópolis** vai de 6,6 % (só GeoSampa) e 55,6 % (Google sozinho) para **57,1 %**; em **Paraisópolis**, de 1,9 % e 43,8 % para **44,1 %**. O ganho sobre o Google sozinho é pequeno nessas duas porque o GeoSampa quase não as mapeia; é maior onde o GeoSampa já tinha casas (Sinhá 47,6 % → 56,3 %, Paranapanema IV 47,5 % → 62,1 %). A meta de ocupação para o preenchimento procedural é 65 %, então ainda faltam construções em boa parte das favelas.
+
+**Correção do centroide (7 de dezembro de 2026).** Os centroides `cx`/`cy` gravados pelo inventário eram calculados com coordenadas UTM absolutas (y ≈ 7,4 milhões) e perdiam precisão: o `cy` errava dezenas de metros. Isso deslocava a atribuição de prédios perto das divisas de subprefeitura e de favela. `geosampa_inventario.py` e `geosampa_reatribuir.py` agora calculam o centroide com origem local, e a reatribuição e a camada unificada foram refeitas. Com isso, os prédios do GeoSampa dentro de favelas passaram de 52.685 para **54.995** (pelo campo `favela`; a soma por polígono dá 55.061, porque alguns polígonos de favela se sobrepõem). Uma primeira rodada da camada unificada, com o centroide antigo, dava 46.825 do GeoSampa nas favelas e 201.190 no total dentro delas; os números acima são os da rodada corrigida.
+
+**Altura 0.** O GeoSampa grava 0 onde não há altura (cerca de 2 % dos prédios). `camada_unificada.py` agora marca esses casos como `sem_altura` em vez de copiar 0 para `altura_corrigida_m`. A camada gerada em 7/12 foi feita antes desse ajuste.
 
 ## 4. Cobertura por subprefeitura
 
@@ -60,46 +126,48 @@ Inventário completo do GeoSampa (`geoportal:edificacao`), baixado em 6 de dezem
 
 | Subprefeitura | Edificações | Com altura | Mediana | P90 | Máx. | ≥ 50 m | Em favela | Favelas c/ ocupação < 25 % |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|
-| Penha | 157.407 | 100 % | 4,0 m | 7,4 m | 128,2 m | 80 | 626 | 31 |
-| Capela Do Socorro | 146.234 | 96 % | 3,5 m | 6,3 m | 83,0 m | 18 | 5.592 | 72 |
-| Itaquera | 137.620 | 100 % | 4,2 m | 7,6 m | 70,4 m | 7 | 2.535 | 35 |
-| Sao Mateus | 123.331 | 100 % | 4,0 m | 7,0 m | 51,0 m | 3 | 3.194 | 26 |
-| Pirituba-Jaragua | 111.309 | 99 % | 4,4 m | 7,8 m | 71,3 m | 41 | 2.244 | 68 |
-| Sao Miguel | 109.299 | 100 % | 3,6 m | 6,7 m | 53,2 m | 2 | 4.330 | 21 |
-| Butanta | 107.364 | 95 % | 4,5 m | 7,9 m | 126,1 m | 282 | 619 | 53 |
-| Mooca | 103.934 | 99 % | 5,2 m | 8,2 m | 90,2 m | 387 | 17 | 4 |
-| Itaim Paulista | 102.029 | 100 % | 3,8 m | 6,7 m | 43,5 m | 0 | 2.087 | 13 |
-| M Boi Mirim | 101.917 | 97 % | 3,7 m | 6,7 m | 62,1 m | 15 | 7.875 | 111 |
-| Ipiranga | 98.302 | 99 % | 4,3 m | 7,6 m | 91,2 m | 210 | 1.235 | 36 |
-| Aricanduva-Formosa-Carrao | 96.197 | 99 % | 4,3 m | 7,7 m | 5143,0 m | 126 | 206 | 7 |
-| Campo Limpo | 95.745 | 98 % | 4,0 m | 7,2 m | 96,0 m | 298 | 2.674 | 140 |
-| Santana-Tucuruvi | 93.854 | 98 % | 4,7 m | 8,2 m | 93,2 m | 373 | 105 | 10 |
-| Freguesia-Brasilandia | 88.766 | 99 % | 4,6 m | 7,9 m | 78,2 m | 68 | 2.122 | 71 |
-| Cidade Ademar | 87.144 | 98 % | 3,9 m | 6,9 m | 60,2 m | 6 | 4.331 | 88 |
-| Vila Prudente | 83.367 | 100 % | 4,3 m | 7,9 m | 111,3 m | 73 | 139 | 17 |
-| Santo Amaro | 82.749 | 96 % | 3,9 m | 7,1 m | 120,4 m | 293 | 172 | 20 |
-| Jacana-Tremembe | 82.179 | 98 % | 4,3 m | 7,6 m | 71,9 m | 19 | 3.319 | 29 |
-| Vila Maria-Vila Guilherme | 81.906 | 99 % | 4,4 m | 7,6 m | 72,7 m | 30 | 185 | 30 |
-| Lapa | 80.552 | 98 % | 4,7 m | 8,5 m | 101,7 m | 471 | 259 | 18 |
-| Casa Verde-Cachoeirinha | 75.497 | 99 % | 4,2 m | 7,6 m | 79,4 m | 49 | 513 | 30 |
-| Vila Mariana | 74.958 | 97 % | 5,1 m | 8,4 m | 93,9 m | 909 | 22 | 8 |
-| Pinheiros | 74.435 | 96 % | 5,8 m | 10,4 m | 319,0 m | 1.564 | 29 | 1 |
-| Ermelino Matarazzo | 73.456 | 100 % | 4,0 m | 7,3 m | 101,3 m | 6 | 933 | 18 |
-| Sapopemba | 71.718 | 99 % | 4,7 m | 7,8 m | 107,9 m | 1 | 2.832 | 21 |
-| Guaianases | 69.992 | 100 % | 3,7 m | 7,0 m | 52,9 m | 1 | 1.850 | 23 |
-| Se | 55.449 | 99 % | 6,6 m | 26,5 m | 135,5 m | 1.330 | 26 | 5 |
-| Jabaquara | 47.795 | 99 % | 3,9 m | 7,2 m | 76,5 m | 63 | 566 | 46 |
-| Parelheiros | 38.239 | 95 % | 3,3 m | 5,8 m | 76,2 m | 1 | 1.267 | 27 |
-| Cidade Tiradentes | 33.729 | 100 % | 3,6 m | 6,8 m | 36,4 m | 0 | 602 | 7 |
-| Perus | 30.493 | 97 % | 3,9 m | 7,3 m | 47,9 m | 0 | 83 | 26 |
-| Fora Do Municipio | 779 | 97 % | 3,5 m | 6,4 m | 11,8 m | 0 | 96 | 0 |
-| **Total** | **2.817.745** | **98 %** | | | | **6.726** | **52.685** | **1112** |
+| Penha | 157.489 | 100 % | 4,0 m | 7,4 m | 128,2 m | 80 | 608 | 29 |
+| Capela Do Socorro | 146.234 | 96 % | 3,5 m | 6,3 m | 83,0 m | 18 | 5.822 | 68 |
+| Itaquera | 137.597 | 100 % | 4,2 m | 7,6 m | 70,4 m | 7 | 2.902 | 33 |
+| Sao Mateus | 123.337 | 100 % | 4,0 m | 7,0 m | 51,0 m | 3 | 3.407 | 27 |
+| Pirituba-Jaragua | 111.358 | 99 % | 4,4 m | 7,8 m | 71,3 m | 41 | 2.335 | 68 |
+| Sao Miguel | 109.205 | 100 % | 3,6 m | 6,7 m | 53,2 m | 2 | 4.606 | 20 |
+| Butanta | 107.356 | 95 % | 4,5 m | 7,9 m | 126,1 m | 283 | 618 | 51 |
+| Mooca | 103.927 | 99 % | 5,2 m | 8,2 m | 90,2 m | 387 | 19 | 4 |
+| Itaim Paulista | 102.124 | 100 % | 3,8 m | 6,7 m | 43,5 m | 0 | 2.277 | 12 |
+| M Boi Mirim | 101.939 | 97 % | 3,7 m | 6,7 m | 62,1 m | 15 | 7.965 | 110 |
+| Ipiranga | 98.307 | 99 % | 4,3 m | 7,6 m | 91,2 m | 210 | 1.255 | 34 |
+| Aricanduva-Formosa-Carrao | 96.205 | 99 % | 4,3 m | 7,7 m | 5143,0 m | 126 | 197 | 7 |
+| Campo Limpo | 95.752 | 98 % | 4,0 m | 7,2 m | 96,0 m | 297 | 2.670 | 137 |
+| Santana-Tucuruvi | 93.845 | 98 % | 4,7 m | 8,2 m | 93,2 m | 373 | 99 | 9 |
+| Freguesia-Brasilandia | 88.774 | 99 % | 4,6 m | 7,9 m | 78,2 m | 68 | 2.171 | 67 |
+| Cidade Ademar | 87.136 | 98 % | 3,9 m | 6,9 m | 60,2 m | 6 | 4.293 | 85 |
+| Vila Prudente | 83.348 | 100 % | 4,3 m | 7,9 m | 111,3 m | 73 | 163 | 16 |
+| Santo Amaro | 82.723 | 96 % | 3,9 m | 7,1 m | 120,4 m | 293 | 177 | 22 |
+| Jacana-Tremembe | 82.186 | 98 % | 4,3 m | 7,6 m | 71,9 m | 19 | 3.585 | 27 |
+| Vila Maria-Vila Guilherme | 81.893 | 99 % | 4,4 m | 7,6 m | 72,7 m | 30 | 186 | 31 |
+| Lapa | 80.474 | 98 % | 4,7 m | 8,5 m | 101,7 m | 471 | 393 | 15 |
+| Casa Verde-Cachoeirinha | 75.498 | 99 % | 4,2 m | 7,6 m | 79,4 m | 49 | 516 | 27 |
+| Vila Mariana | 74.953 | 97 % | 5,1 m | 8,4 m | 93,9 m | 909 | 22 | 8 |
+| Pinheiros | 74.497 | 96 % | 5,8 m | 10,4 m | 319,0 m | 1.564 | 21 | 1 |
+| Ermelino Matarazzo | 73.426 | 100 % | 4,0 m | 7,3 m | 101,3 m | 6 | 977 | 16 |
+| Sapopemba | 71.745 | 99 % | 4,7 m | 7,8 m | 107,9 m | 1 | 3.033 | 21 |
+| Guaianases | 69.997 | 100 % | 3,7 m | 7,0 m | 52,9 m | 1 | 2.006 | 21 |
+| Se | 55.444 | 99 % | 6,6 m | 26,5 m | 135,5 m | 1.330 | 25 | 5 |
+| Jabaquara | 47.826 | 99 % | 3,9 m | 7,2 m | 76,5 m | 63 | 489 | 47 |
+| Parelheiros | 38.241 | 95 % | 3,3 m | 5,8 m | 76,2 m | 1 | 1.345 | 28 |
+| Cidade Tiradentes | 33.725 | 100 % | 3,6 m | 6,8 m | 36,4 m | 0 | 617 | 6 |
+| Perus | 30.470 | 97 % | 3,9 m | 7,3 m | 47,9 m | 0 | 100 | 24 |
+| Fora Do Municipio | 714 | 97 % | 3,5 m | 6,5 m | 11,8 m | 0 | 96 | 0 |
+| **Total** | **2.817.745** | **98 %** | | | | **6.726** | **54.995** | **1076** |
 
 Dados: PMSP / GeoSampa, CC BY-SA 4.0. Gerado por [`Tools/city/geosampa_inventario.py`](../../Tools/city/README.md) e [`geosampa_reatribuir.py`](../../Tools/city/README.md).
 
 ### Correção de borda
 
 A primeira versão usou limites simplificados e deixou **3.229 prédios "fora"** de qualquer subprefeitura. Com os limites completos (`geosampa_reatribuir.py`, shapely): **2.450 foram para a subprefeitura certa** (sobretudo Parelheiros 592, M'Boi Mirim 529, Cidade Ademar 297, Butantã 284, Itaim Paulista 131), **779 ficam fora do limite do município** (provavelmente divisa e represas; a conferir) e **368 prédios que já estavam atribuídos mudaram de subprefeitura** por causa da divisa mais precisa (por exemplo, 260 de Santana-Tucuruvi para Casa Verde-Cachoeirinha). Prédios fora de qualquer limite, mas a até 100 m de um, são ligados ao limite mais próximo e marcados com `limite: "proximo"`.
+
+**Correção do centroide (7 de dezembro de 2026):** o centroide de cada prédio era calculado com coordenadas UTM absolutas e errava dezenas de metros no eixo norte-sul, o que mudava a subprefeitura e a favela de prédios perto das divisas. Depois de recalcular o centroide com origem local e refazer a reatribuição: dos **3.229** prédios que a primeira versão deixou "fora", **2.515** vão para uma subprefeitura e **714** continuam fora do limite do município; **2.687** prédios que já tinham subprefeitura mudaram de subprefeitura (antes eram 368). Os prédios do GeoSampa dentro de favelas passam de 52.685 para **54.995**.
 
 ### Alturas suspeitas: sinalizadas, não editadas
 
@@ -133,23 +201,23 @@ O GeoSampa mapeia muito bem a cidade formal, mas **quase não tem as casas dentr
 
 | Favela | Domicílios (HABISP) | Área (ha) | GeoSampa | OSM | Microsoft | Google OB v3 | Google 2.5D Temporal 2023 (estimativa) |
 |---|---:|---:|---:|---:|---:|---:|---:|
-| PARAISÓPOLIS | 17.159 | 74,8 | 110 | 3.414 | 1.065 | 6.683 | 7.859 |
-| HELIÓPOLIS | 15.843 | 62,6 | 571 | 3 | 433 | 6.601 | 7.002 |
-| SINHÁ | 3.500 | 16,5 | 863 | 892 | 32 | 1.832 | 1.924 |
-| JARDIM JAQUELINE | 3.392 | 13,4 | 9 | 0 | 158 | 1.468 | 1.638 |
-| JARDIM COLOMBO | 3.244 | 14,5 | 23 | 190 | 280 | 1.223 | 1.510 |
-| JARDIM NORONHA I, II E III | 3.237 | 13,0 | 410 | 382 | 149 | 1.261 | 1.332 |
-| PARQUE NOVO GRAJAÚ / JOÃO CABANAS | 2.500 | 30,7 | 24 | 10 | 136 | 529 | 570 |
-| CAIXA D'AGUA | 2.500 | 8,1 | 164 | 157 | 72 | 1.159 | 1.130 |
-| SAPÉ | 2.429 | 8,3 | 13 | 0 | 72 | 620 | 700 |
-| JARDIM FIM DE SEMANA | 2.318 | 12,4 | 14 | 6 | 180 | 1.584 | 1.741 |
-| PARANAPANEMA IV | 2.000 | 8,4 | 498 | 526 | 139 | 790 | 879 |
-| SÃO REMO | 2.000 | 8,3 | 6 | 1 | 100 | 1.021 | 1.106 |
-| **Todas as 1.697 favelas** | **397.408** | | **52.685** | **49.264** | **31.573** | **249.894** | **271.470** |
+| PARAISÓPOLIS | 17.159 | 74,8 | 104 | 3.414 | 1.065 | 6.683 | 7.859 |
+| HELIÓPOLIS | 15.843 | 62,6 | 594 | 3 | 433 | 6.601 | 7.002 |
+| SINHÁ | 3.500 | 16,5 | 874 | 892 | 32 | 1.832 | 1.924 |
+| JARDIM JAQUELINE | 3.392 | 13,4 | 1 | 0 | 158 | 1.468 | 1.638 |
+| JARDIM COLOMBO | 3.244 | 14,5 | 25 | 190 | 280 | 1.223 | 1.510 |
+| JARDIM NORONHA I, II E III | 3.237 | 13,0 | 425 | 382 | 149 | 1.261 | 1.332 |
+| PARQUE NOVO GRAJAÚ / JOÃO CABANAS | 2.500 | 30,7 | 14 | 10 | 136 | 529 | 570 |
+| CAIXA D'AGUA | 2.500 | 8,1 | 159 | 157 | 72 | 1.159 | 1.130 |
+| SAPÉ | 2.429 | 8,3 | 9 | 0 | 72 | 620 | 700 |
+| JARDIM FIM DE SEMANA | 2.318 | 12,4 | 6 | 6 | 180 | 1.584 | 1.741 |
+| PARANAPANEMA IV | 2.000 | 8,4 | 529 | 526 | 139 | 790 | 879 |
+| SÃO REMO | 2.000 | 8,3 | 7 | 1 | 100 | 1.021 | 1.106 |
+| **Todas as 1.697 favelas** | **397.408** | | **54.995** | **49.264** | **31.573** | **249.894** | **271.470** |
 
 | Fonte | Total nas favelas | Por domicílio | Mediana por domicílio (favelas com ≥ 50 dom.) | Favelas com menos de 10 % | Favelas com zero |
 |---|---:|---:|---:|---:|---:|
-| GeoSampa (CC BY-SA 4.0) | 52.685 | 0,13 | 0,05 | 700 de 1114 | 239 |
+| GeoSampa (CC BY-SA 4.0) | 54.995 | 0,14 | 0,03 | 704 de 1114 | 438 |
 | OpenStreetMap (ODbL) | 49.264 | 0,12 | 0,00 | 781 de 1114 | 844 |
 | Microsoft Building Footprints (CDLA Permissive 2.0) | 31.573 | 0,08 | 0,06 | 753 de 1114 | 293 |
 | **Google Open Buildings v3** (CC BY 4.0 ou ODbL) | **249.894** (193.542 com confiança ≥ 0,70) | **0,63** | **0,61** | **13 de 1114** | 25 |
@@ -157,7 +225,7 @@ O GeoSampa mapeia muito bem a cidade formal, mas **quase não tem as casas dentr
 
 Leitura:
 
-- **Google Open Buildings v3 é a melhor fonte de plantas** nas favelas: cobre quase todas (só 25 favelas ficam com zero) e tem ~0,6 construção por domicílio, o que bate com prédios de 2 a 3 andares com mais de uma família. Em **Heliópolis**: 6.601 construções (GeoSampa 571, Microsoft 433, OSM 3). Em **Paraisópolis**: 6.683 (GeoSampa 110, OSM 3.414, Microsoft 1.065). Cada polígono do Google traz área e confiança; a confiança ≥ 0,70 é o corte recomendado para uso direto.
+- **Google Open Buildings v3 é a melhor fonte de plantas** nas favelas: cobre quase todas (só 25 favelas ficam com zero) e tem ~0,6 construção por domicílio, o que bate com prédios de 2 a 3 andares com mais de uma família. Em **Heliópolis**: 6.601 construções (GeoSampa 594, Microsoft 433, OSM 3). Em **Paraisópolis**: 6.683 (GeoSampa 104, OSM 3.414, Microsoft 1.065). Cada polígono do Google traz área e confiança; a confiança ≥ 0,70 é o corte recomendado para uso direto.
 - **O 2.5D Temporal** não dá plantas (resolução efetiva de ~4 m), mas dá **altura média e fração construída** por favela e por ano, e permite ver crescimento: +16 % de construções em todas as favelas entre 2016 e 2023 (234.578 → 271.470; Heliópolis 6.497 → 7.002, Paraisópolis 6.899 → 7.859), e ocupações novas como o Parque Novo Grajaú (23 → 570).
 - **Parâmetros para gerar o casario** (mediana das 593 favelas com mais de 1 ha): ocupação do terreno **65 %** (percentis 10 e 90: 38 % e 77 %; Heliópolis 70 %, Paraisópolis 68 %), altura média **7,5 m** (6,2–9,6 m; Heliópolis 8,8 m, ou seja, ~3 andares), área típica de uma construção **42 m²** (17–99 m²).
 - **OSM** é muito desigual: em Paraisópolis tem 3.414, mas em Heliópolis só 3 e em **844 favelas zero**. Em vários distritos o OSM quase não tem prédios (Freguesia-Brasilândia 1.449, Cidade Ademar 502, Jabaquara 664, Casa Verde 1.347 contra 75 a 90 mil no GeoSampa), porque a importação da Prefeitura de 2015 não cobriu tudo. Serve para ruas, vielas e nomes, não para prédios.

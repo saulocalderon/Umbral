@@ -52,8 +52,18 @@ def H(sub):
     if sub not in handles: handles[sub] = gzip.open(os.path.join(ndir, slug(sub) + ".geojsonl.gz"), "wt", encoding="utf-8")
     return handles[sub]
 CH = 50000
+def centroide(geom):
+    # centroide recalculado com origem local (o cx/cy gravado pelas versoes antigas do inventario tinha erro de dezenas de metros no cy)
+    c = geom["coordinates"]; ring = c[0][0] if geom["type"] == "MultiPolygon" else c[0]
+    a = np.asarray(ring, dtype=np.float64)[:, :2]; o = a[0].copy(); a = a - o; x, y = a[:, 0], a[:, 1]
+    cr = x[:-1] * y[1:] - x[1:] * y[:-1]; A = cr.sum() / 2.0
+    if abs(A) < 1e-9: return float(x.mean() + o[0]), float(y.mean() + o[1])
+    return float(((x[:-1] + x[1:]) * cr).sum() / (6 * A) + o[0]), float(((y[:-1] + y[1:]) * cr).sum() / (6 * A) + o[1])
 def process(batch):
     global moved
+    for r in batch:
+        if r.get("geometry"):
+            r["properties"]["cx"], r["properties"]["cy"] = (round(v, 2) for v in centroide(r["geometry"]))
     n = len(batch); cx = np.array([r["properties"]["cx"] for r in batch]); cy = np.array([r["properties"]["cy"] for r in batch])
     pts = points(cx, cy)
     si = match(st, pts, n); di = match(dt, pts, n); fi = match(ft, pts, n)

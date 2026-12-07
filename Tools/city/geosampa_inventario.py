@@ -83,13 +83,14 @@ class PolyIndex:
 
 def ring_area_centroid(ring):
     a = np.asarray(ring, dtype=np.float64)[:, :2]
+    o = a[0].copy(); a = a - o   # origem local: com UTM (y ~ 7,4e6) o produto cruzado perde precisao e o centroide erra dezenas de metros
     x, y = a[:, 0], a[:, 1]
     cr = x[:-1] * y[1:] - x[1:] * y[:-1]
     A = cr.sum() / 2.0
     if abs(A) < 1e-9:
-        return 0.0, x.mean(), y.mean()
+        return 0.0, x.mean() + o[0], y.mean() + o[1]
     cx = ((x[:-1] + x[1:]) * cr).sum() / (6 * A); cy = ((y[:-1] + y[1:]) * cr).sum() / (6 * A)
-    return abs(A), cx, cy
+    return abs(A), cx + o[0], cy + o[1]
 
 def pick_name(props):
     if isinstance(props, dict) and "properties" in props: props = props["properties"] or {}

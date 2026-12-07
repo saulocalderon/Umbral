@@ -43,7 +43,7 @@ for r in csv.DictReader(open(a.correcoes, encoding="utf-8")): corr[int(r["id"])]
 temporal = json.load(open(a.temporal))
 def h_corrigida(i, h):
     """devolve (altura_corrigida, origem, correcao)"""
-    if h is None: return None, "sem_altura", None
+    if h is None or h <= 0: return None, "sem_altura", None   # GeoSampa grava 0 onde nao ha altura
     r = corr.get(i)
     if r is None: return h, "geosampa", None
     ac = r["acao"]
@@ -71,7 +71,7 @@ for fn in sorted(os.listdir(a.geosampa)):
                                   "area_m2": p.get("area_m2"), "confianca": None}}
             W(subn).write(json.dumps(out, ensure_ascii=False, separators=(",", ":")) + "\n")
             C(subn, "geosampa")
-            if h is None: C(subn, "sem_altura")
+            if hc is None: C(subn, "sem_altura")
             if org.startswith("corrigida"): C(subn, "corrigidas")
             if p.get("favela"):
                 C(subn, "geosampa_favela"); fav_idx_geo.append(shape(ft["geometry"])); fav_geo_names.append(p["favela"])

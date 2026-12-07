@@ -1,10 +1,10 @@
 # SPDX-License-Identifier: MIT
 # Umbral - gera a tabela markdown das estatisticas do inventario GeoSampa.
 # Uso: python geosampa_tabela.py D:\UmbralAssets\mapa-sp
-import json, sys
+import json, os, sys
 out = sys.argv[1]
-S = json.load(open(out + r"\estatisticas-subprefeituras.json", encoding="utf-8"))
-F = json.load(open(out + r"\estatisticas-favelas.json", encoding="utf-8"))
+S = json.load(open(os.path.join(out, "estatisticas-subprefeituras.json"), encoding="utf-8"))
+F = json.load(open(os.path.join(out, "estatisticas-favelas.json"), encoding="utf-8"))
 def br(n): return f"{n:,}".replace(",", ".")
 def dec(x): return f"{x:.1f}".replace(".", ",")
 rows = sorted(S.items(), key=lambda kv: -kv[1]["edificacoes"])
@@ -29,5 +29,5 @@ for nm, v in lowg:
     L2.append(f"| {nm} | {(v.get('subprefeitura') or '?').title()} | {dec(v['area_poligono_m2']/1e4)} | {br(v['n'])} | {100*(v.get('taxa_ocupacao') or 0):.0f} % |")
 hel = {nm: v for nm, v in F.items() if "heli" in nm.lower()}
 L2 += ["", "Heliópolis (polígonos HABISP com esse nome): " + "; ".join(f"{nm}: {br(v['n'])} edificações, {dec((v.get('area_poligono_m2') or 0)/1e4)} ha, ocupação {100*(v.get('taxa_ocupacao') or 0):.0f} %" for nm, v in hel.items())]
-open(out + r"\tabela-subprefeituras.md", "w", encoding="utf-8").write("\n".join(L) + "\n\n" + "\n".join(L2) + "\n")
+open(os.path.join(out, "tabela-subprefeituras.md"), "w", encoding="utf-8").write("\n".join(L) + "\n\n" + "\n".join(L2) + "\n")
 print("\n".join(L)); print("\n".join(L2))
