@@ -1,0 +1,13 @@
+{
+ "_nota": "Proposta inicial (nao validada em campo). Escolher classe por altura/area/zona; sorteio deterministico dentro da lista usando hash(osm_id). Cores sRGB hex.",
+ "_estatistica_osm_sp": "roof:colour mais comum em SP no OSM: silver 846, grey 322, #aaaaaa 248, #ff8000 229, maroon 108 -> telhado de metal/fibrocimento cinza domina, ceramica laranja/marrom em segundo.",
+ "classes": {
+  "favela_tijolo_reboco": {"quando": "dentro da mascara de favela, h<=10 m", "fachada": ["#b5654a","#a8573f","#c98f6f","#cfc3ae","#9c9a95","#d8b86a","#7fa3a8"], "telhado": ["#9a9a96","#b0552d","#a44a2a","#8c8c8c"]},
+  "casa_baixa_reboco": {"quando": "fora de favela, h<=10 m, area<400", "fachada": ["#e0d4bc","#d9c9a8","#eeeeee","#e8dcc0","#cdbfa5","#c9b79c"], "telhado": ["#b0552d","#9a9a96","#a0522d"]},
+  "comercio_galpao": {"quando": "area>=600 e h<=12", "fachada": ["#c8c8c8","#d9d4c8","#b5b5b0"], "telhado": ["#b0b0b0","#c0c0c0","#a8a8a4"]},
+  "predio_residencial_medio": {"quando": "10<h<=40", "fachada": ["#cfc4b0","#d9cdb8","#bdb5a5","#e3d9c3","#a8a29a"], "telhado": ["#8c8c88","#9a9a96","#b0552d"]},
+  "torre_alta": {"quando": "h>40", "fachada": ["#b8bcc2","#8c949a","#a9a59c","#6e8a9a","#c9c4b8"], "telhado": ["#8c8c88","#a0a09c"]},
+  "concreto_aparente_modernista": {"quando": "OSM building:material=concrete ou lista de marcos", "fachada": ["#9a9893","#8e8b85"], "telhado": ["#8c8c88"]}
+ },
+ "ajuste_por_epoca": "se start_date<1960: fachada mais quente/escura (-5 L); 1960-1990: concreto/pastilha; >2000: vidro/azul-cinza. So aplicar onde start_date existir (56 predios no OSM-SP tem start_date com cor, ver README)."
+}
