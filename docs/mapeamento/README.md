@@ -11,5 +11,6 @@ A primeira etapa do 1brau é mapear a cidade inteira, do jeito que ela é. Esta 
 - **[FONTES-E-ATRIBUICAO.md](FONTES-E-ATRIBUICAO.md)** — cada fonte de dados, a licença verificada e o crédito obrigatório.
 - **[CAMINHAMENTO-PAULISTA.md](CAMINHAMENTO-PAULISTA.md)** — roteiro de rua: a Avenida Paulista inteira, as descidas e o corredor até Heliópolis.
 - **[NASCIMENTO-RASCUNHO.md](NASCIMENTO-RASCUNHO.md)** — *rascunho* dos pesos do nascimento aleatório (mais gente pobre do que rica).
+- **[TESTE-MASP.md](TESTE-MASP.md)** — teste visual do MASP no Unreal Engine 5.8: como rodar, fontes (OpenStreetMap, ODbL), o que falta e próximos passos (a Avenida Paulista inteira). ([English](TESTE-MASP.en.md))
 
 Os scripts estão em [`Tools/city`](../../Tools/city/README.md). **Os dados baixados não ficam no Git**: cada pessoa roda os scripts e guarda os dados fora do repositório.
