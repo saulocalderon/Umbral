@@ -225,7 +225,7 @@ In *Apps*: Epic Games Launcher, Visual Studio 2022 (or the edition that matches 
 
 The public repository is [https://github.com/saulocalderon/Umbral](https://github.com/saulocalderon/Umbral).
 
-Today it holds documentation, the license, `.gitignore`, `.gitattributes` (LFS), and `.env.example`. **The Unreal project (`.uproject`, `Source/`, `Content/`) will be added soon.** The steps below already describe the flow that applies once that commit exists, so nobody gets lost.
+It holds the Unreal Engine 5.8 project (`Umbral.uproject`, the C++ module in `Source/`, and the content in `Content/`), the settings in `Config/`, the mapping scripts in `Tools/`, and the documentation in `docs/`, plus the license, `.gitignore`, `.gitattributes` (LFS), and `.env.example`.
 
 ### 4.1 Clone
 
@@ -249,9 +249,9 @@ git lfs pull
 
 If you skip `git lfs pull`, `.uasset` files, textures, audio, and meshes may be left as LFS pointers (a few bytes). See the [FAQ](#9-faq-and-troubleshooting).
 
-### 4.2 When the `.uproject` exists
+### 4.2 Open the project in Unreal
 
-1. Confirm the installed Unreal version is **the same** one declared in the `.uproject`.
+1. Confirm the installed Unreal version is **the same** one declared in the `.uproject` (5.8), and that the Cesium for Unreal plugin is in `Plugins/CesiumForUnreal/` (see [section 3.2](#32-epic-games-launcher-and-unreal-engine-5)).
 2. Right-click the `.uproject` → *Generate Visual Studio project files* (or, in Unreal, *Tools* → *Refresh Visual Studio Project*).
 3. Open the `.uproject` in Unreal Editor, or open the `.sln` in Visual Studio and build the game target (*Development Editor*, *Win64*).
 4. If the editor asks to rebuild modules, accept. The first launch compiles shaders and can take a long time; leave the machine on and the SSD with free space.
