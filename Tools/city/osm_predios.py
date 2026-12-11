@@ -25,5 +25,5 @@ class H(osmium.SimpleHandler):
         if (h==h and h>=100) or 'name' in t and (h==h and h>=60): self.tall.append({'lon':cx,'lat':cy,'h':h,'name':t.get('name'),'area':ar})
 h=H(); h.apply_file(sys.argv[1],locations=True,idx='flex_mem')
 np.savez_compressed(sys.argv[2],lon=np.array(h.lon),lat=np.array(h.lat),area=np.array(h.ar),h=np.array(h.h),lv=np.array(h.lv))
-json.dump(h.tall,open(sys.argv[2]+'.tall.json','w'),ensure_ascii=False)
+json.dump(h.tall,open(sys.argv[2]+'.tall.json','w',encoding='utf-8'),ensure_ascii=False)
 print('predios totais regiao',h.n,'no bbox',len(h.lon))

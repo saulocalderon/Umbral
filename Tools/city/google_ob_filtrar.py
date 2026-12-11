@@ -5,7 +5,7 @@ import sys, csv, gzip, json
 csv.field_size_limit(10**7)
 W,S,E,N=-46.84,-24.01,-46.35,-23.35
 n=0;k=0
-out=gzip.open('gob_sp_v3.csv.gz','wt')
+out=gzip.open('gob_sp_v3.csv.gz','wt',encoding='utf-8',newline='')
 w=csv.writer(out)
 w.writerow(['lat','lon','area_m2','confidence','wkt'])
 for r in csv.reader(sys.stdin):

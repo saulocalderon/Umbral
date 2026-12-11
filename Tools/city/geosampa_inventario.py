@@ -137,7 +137,7 @@ def main():
     state_fp = os.path.join(out, "geosampa", "estado.json")
     state = {"last_id": -1, "done": False, "n": 0}
     if os.path.exists(state_fp):
-        with open(state_fp) as fh: state = json.load(fh)
+        with open(state_fp, encoding="utf-8") as fh: state = json.load(fh)
 
     pages = 0
     while not state["done"] and not a.stats_only:
@@ -175,12 +175,12 @@ def main():
         state["last_id"] = max(float(f["properties"]["cd_identificador"]) for f in feats)
         if state["last_id"] == int(state["last_id"]): state["last_id"] = int(state["last_id"])
         state["n"] += n
-        with open(state_fp, "w") as fh: json.dump(state, fh)
+        with open(state_fp, "w", encoding="utf-8") as fh: json.dump(state, fh)
         pages += 1
         log("pagina", pages, "n", n, "total", state["n"], "ultimo id", state["last_id"], "%.1fs" % (time.time() - t0))
         if n < a.page: state["done"] = True
         if a.max_pages and pages >= a.max_pages: break
-    with open(state_fp, "w") as fh: json.dump(state, fh)
+    with open(state_fp, "w", encoding="utf-8") as fh: json.dump(state, fh)
     if state["done"] or a.stats_only:
         stats(out, edir, favs)
 

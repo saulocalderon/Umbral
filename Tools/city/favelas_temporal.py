@@ -10,7 +10,7 @@ from rasterio.transform import Affine
 from shapely.geometry import shape, box
 from concurrent.futures import ThreadPoolExecutor
 
-fav = json.load(open(sys.argv[1]))["features"]; tiles = json.load(open(sys.argv[2])); out = sys.argv[3]
+fav = json.load(open(sys.argv[1], encoding="utf-8"))["features"]; tiles = json.load(open(sys.argv[2], encoding="utf-8")); out = sys.argv[3]
 years = sys.argv[4:] or ["2016", "2023"]
 W = 12500.0
 def vsi(u): return "/vsicurl/" + u.replace("gs://", "https://storage.googleapis.com/")
@@ -59,5 +59,5 @@ with ThreadPoolExecutor(8) as ex:
     for (gid, r), job in zip(ex.map(one, jobs), jobs):
         res.setdefault(str(gid), {})[job[3]] = r; done += 1
         if done % 100 == 0: print(done, len(jobs), round(time.time() - t0), "s", flush=True)
-json.dump(res, open(out, "w"), indent=0)
+json.dump(res, open(out, "w", encoding="utf-8"), indent=0)
 print("ok")

@@ -40,7 +40,7 @@ stree = STRtree(SG); ftree = STRtree(FG)
 # correcoes de altura (so GeoSampa)
 corr = {}
 for r in csv.DictReader(open(a.correcoes, encoding="utf-8")): corr[int(r["id"])] = r
-temporal = json.load(open(a.temporal))
+temporal = json.load(open(a.temporal, encoding="utf-8"))
 def h_corrigida(i, h):
     """devolve (altura_corrigida, origem, correcao)"""
     if h is None or h <= 0: return None, "sem_altura", None   # GeoSampa grava 0 onde nao ha altura

@@ -66,5 +66,5 @@ big = np.nonzero(hs >= 30)[0]; pi, gi = otree.query_nearest(points(xs[big], ys[b
 pairs = [(hs[big[p]], oh[g]) for p, g in zip(pi, gi) if not np.isnan(oh[g])]
 if pairs:
     r = np.array([b / a_ for a_, b in pairs]); print("pares GeoSampa>=30m x OSM:", len(pairs), "razao OSM/GeoSampa mediana", round(float(np.median(r)), 2), "p10", round(float(np.percentile(r, 10)), 2), "p90", round(float(np.percentile(r, 90)), 2))
-    json.dump({"pares": len(pairs), "razao_mediana": float(np.median(r)), "p10": float(np.percentile(r, 10)), "p90": float(np.percentile(r, 90))}, open(os.path.join(a.out, "conferencia-global.json"), "w"))
+    json.dump({"pares": len(pairs), "razao_mediana": float(np.median(r)), "p10": float(np.percentile(r, 10)), "p90": float(np.percentile(r, 90))}, open(os.path.join(a.out, "conferencia-global.json"), "w", encoding="utf-8"))
 print("ok")
