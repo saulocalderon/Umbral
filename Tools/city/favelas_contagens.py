@@ -12,7 +12,7 @@ from shapely.geometry import shape
 from shapely import transform as shp_transform
 from pyproj import Transformer
 os.chdir(sys.argv[1])
-fav = json.load(open("favelas.geojson"))["features"]; G = []; ID = []; P = {}
+fav = json.load(open("favelas.geojson", encoding="utf-8"))["features"]; G = []; ID = []; P = {}
 for f in fav:
     if not f["geometry"]: continue
     g = shape(f["geometry"]); g = g if g.is_valid else g.buffer(0); G.append(g); gid = str(f["properties"]["gid"]); ID.append(gid)
@@ -33,12 +33,12 @@ gob, gob70 = contar(gx, gy, conf=df.confidence.values)
 # Microsoft: centroide de cada poligono (WGS84) -> EPSG:31983
 mx = []; my = []; k = 0
 while os.path.exists(f"ms_{k}.csv.gz"):
-    with gzip.open(f"ms_{k}.csv.gz", "rt") as fh:
+    with gzip.open(f"ms_{k}.csv.gz", "rt", encoding="utf-8") as fh:
         for line in fh:
             c = np.asarray(json.loads(line)["geometry"]["coordinates"][0]); mx.append(c[:, 0].mean()); my.append(c[:, 1].mean())
     k += 1
 msx, msy = t31983.transform(np.array(mx), np.array(my)); ms, _ = contar(msx, msy)
-gs = json.load(open("estatisticas-favelas.json")); tmp = json.load(open("favelas_temporal.json"))
+gs = json.load(open("estatisticas-favelas.json", encoding="utf-8")); tmp = json.load(open("favelas_temporal.json", encoding="utf-8"))
 rows = {}
 for gid in ID:
     nm = P[gid]["nome"]; r = rows.setdefault(nm, dict(nome=nm, dom=0, area_m2=0.0, ms=0, osm=0, gob=0, gob70=0, t16=0.0, t23=0.0))
@@ -58,4 +58,4 @@ for k in ["geosampa", "osm", "ms", "gob", "t23"]:
     res["mediana_por_domicilio_" + k] = round(statistics.median(r[k] / r["dom"] for r in big), 3)
     res["abaixo_10pct_" + k] = sum(1 for r in big if r[k] / r["dom"] < 0.1)
     res["favelas_com_zero_" + k] = sum(1 for r in rows.values() if r[k] == 0)
-json.dump(res, open("cobertura-favelas-resumo.json", "w"), indent=1); print(json.dumps(res, indent=1))
+json.dump(res, open("cobertura-favelas-resumo.json", "w", encoding="utf-8"), indent=1); print(json.dumps(res, indent=1))
